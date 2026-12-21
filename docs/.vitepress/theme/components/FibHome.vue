@@ -15,49 +15,49 @@ const entries: CatalogEntry[] = Array.isArray((catalogData as any).entries)
 const stats = computed(() => {
   const count = (kind: string) => entries.filter((e) => e.kind === kind).length
   return [
-    { value: count('scroll'), label: '诡厄古卷', unit: '卷' },
-    { value: count('shop_item'), label: '黑市与商铺', unit: '项' },
-    { value: count('gateway'), label: '试炼门扉', unit: '座' },
-    { value: count('quest_chapter'), label: '任务章节', unit: '章' }
+    { value: 271, label: '收录模组', unit: '个' },
+    { value: 21, label: '系统百科', unit: '篇' },
+    { value: count('shop_item'), label: '商铺与黑市', unit: '项' },
+    { value: count('scroll') + count('gateway'), label: '古卷与门扉', unit: '条' }
   ]
 })
 
-const chapters = [
+const journeys = [
   {
-    num: 'I',
-    title: '开局与求生指引',
-    subtitle: 'FIRST STEPS & SURVIVAL',
-    desc: '从荒野苏醒到建立第一座安全据点：体温、饮水、部位损伤与前十日关键节奏。',
-    link: '/guides/getting-started',
+    num: '01',
+    title: '初识《菌染亵渎》',
+    subtitle: 'ABOUT THIS MODPACK',
+    desc: '没玩过？30 秒看懂这包到底好玩在哪：暗黑废都生存、孢子生态演化、自研身体改造与处决演出。',
+    link: '/guides/intro',
     accent: 'crimson',
+    icon: 'eye'
+  },
+  {
+    num: '02',
+    title: '入坑与前十日求生',
+    subtitle: 'INSTALL & FIRST 10 DAYS',
+    desc: '版本配置、光影优化、联机须知，以及从起始安全屋逃生到熬过第 10 天心智苏醒的完整节奏。',
+    link: '/guides/first-10-days',
+    accent: 'gold',
     icon: 'flame'
   },
   {
-    num: 'II',
-    title: '诡厄古卷与仪式',
-    subtitle: 'GOETY SCROLLS & RITUALS',
-    desc: '四层古卷研究树解锁脉络、自定义菌染与星辰祭坛搭建，以及常见仪式避坑。',
-    link: '/guides/goety-scrolls',
-    accent: 'gold',
-    icon: 'scroll'
-  },
-  {
-    num: 'III',
-    title: '黑市经济与商铺',
-    subtitle: 'BLACK MARKET & CURRENCY',
-    desc: '常驻商铺清单、货币换算与赚钱路线，快速锁定关键饰品、材料与黑市交易。',
-    link: '/guides/economy-blackmarket',
+    num: '03',
+    title: '全站七大专题百科',
+    subtitle: 'FULL ENCYCLOPEDIA',
+    desc: '按系统细化收录全部自研与主流模组：生理改造、孢子强敌、枪械处决、机械血肉、诡厄饰品与城镇同伴。',
+    link: '/guides/',
     accent: 'amber',
-    icon: 'scale'
+    icon: 'book'
   },
   {
-    num: 'IV',
-    title: '菌染生态与终局',
-    subtitle: 'MYCELIUM & ENDGAME',
-    desc: '孢子演化机制、该隐维度进阶、压制器与敌对城镇应对策略，直面终局亵渎。',
-    link: '/guides/fungal-survival',
+    num: '04',
+    title: '高频避坑与 FAQ',
+    subtitle: 'TROUBLESHOOTING & FAQ',
+    desc: '汇总玩家最常卡关的问题：仪式为什么失败、探险家指南针怎么搜结构、黑市与门扉在哪找。',
+    link: '/guides/progression-faq',
     accent: 'violet',
-    icon: 'spore'
+    icon: 'shield'
   }
 ]
 </script>
@@ -85,29 +85,29 @@ const chapters = [
       <div class="hero-inner">
         <div class="hero-eyebrow">
           <span class="eyebrow-dot"></span>
-          <span>MINECRAFT 1.20.1 · FORGE · 官方典籍</span>
+          <span>MINECRAFT 1.20.1 · FORGE 47.4 · 官方玩家百科</span>
         </div>
 
         <h1 class="hero-title">菌染亵渎</h1>
         <p class="hero-en">FUNGAL INFECTION : BLASPHEMY</p>
 
         <p class="hero-lead">
-          当赤色菌丝爬上黑曜石圣坛，当古卷低语唤醒禁忌仪式。<br />
-          这里收录整合包实况图鉴、古卷研究脉络、黑市商铺与核心生存攻略。
+          断电废都、赤色菌丝、枪火机械与禁忌仪式的暗黑硬核生存整合包。<br />
+          无论你是初次听说的新人，还是正在攻坚终局的老玩家，这里都有完整实测百科与实时图鉴。
         </p>
 
         <div class="hero-actions">
-          <a :href="withBase('/codex')" class="btn-primary">
-            <span>开启图鉴检索</span>
+          <a :href="withBase('/guides/intro')" class="btn-primary">
+            <span>新人 30 秒初识</span>
             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16">
               <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </a>
           <a :href="withBase('/guides/')" class="btn-secondary">
-            阅读玩法典籍
+            浏览七大百科
           </a>
-          <a :href="withBase('/reference/scrolls')" class="btn-ghost">
-            古卷研究树
+          <a :href="withBase('/codex')" class="btn-ghost">
+            实时图鉴检索
           </a>
         </div>
 
@@ -123,17 +123,17 @@ const chapters = [
       </div>
     </section>
 
-    <!-- Four Grimoire Chapters -->
+    <!-- Four Player-Journey Entry Cards -->
     <section class="home-section">
       <div class="section-head">
-        <span class="section-kicker">CODEX CHAPTERS</span>
-        <h2 class="section-title">四大核心典籍</h2>
-        <p class="section-desc">按游玩阶段梳理的纯粹玩家向指南，快速定位生存要点与进阶路径。</p>
+        <span class="section-kicker">START YOUR JOURNEY</span>
+        <h2 class="section-title">从入坑到精通，按需直达</h2>
+        <p class="section-desc">告别零碎黑话，按「认识整合包 → 顺利开局 → 查全套系统 → 解决卡关」四步清晰导航。</p>
       </div>
 
       <div class="chapter-grid">
         <a
-          v-for="ch in chapters"
+          v-for="ch in journeys"
           :key="ch.num"
           :href="withBase(ch.link)"
           class="chapter-card"
@@ -142,19 +142,20 @@ const chapters = [
           <div class="chapter-top">
             <span class="chapter-roman">{{ ch.num }}</span>
             <div class="chapter-icon-box">
-              <svg v-if="ch.icon === 'flame'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <svg v-if="ch.icon === 'eye'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z" />
+                <circle cx="12" cy="12" r="2.8" />
+              </svg>
+              <svg v-else-if="ch.icon === 'flame'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
                 <path d="M12 3c.5 4-3 6-3 10a5 5 0 0 0 10 0c0-3.5-2.5-6-3.5-8-.5 2-1.5 3-2.5 3.5.5-2 0-4-1-5.5Z" stroke-linejoin="round" />
               </svg>
-              <svg v-else-if="ch.icon === 'scroll'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M8 4h10a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-1v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1a2 2 0 0 1 2-2h1V6a2 2 0 0 1 1-2Z" />
-                <path d="M10 9h4M10 13h4" stroke-linecap="round" />
-              </svg>
-              <svg v-else-if="ch.icon === 'scale'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M12 3v18M5 7h14M7 7l-3 6h6l-3-6Zm10 0-3 6h6l-3-6ZM8 21h8" stroke-linecap="round" stroke-linejoin="round" />
+              <svg v-else-if="ch.icon === 'book'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" />
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
               </svg>
               <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <circle cx="12" cy="12" r="3" />
-                <path d="M12 3v4M12 17v4M4.2 7.5l3.5 2M16.3 14.5l3.5 2M4.2 16.5l3.5-2M16.3 9.5l3.5-2" stroke-linecap="round" />
+                <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" stroke-linejoin="round" />
+                <path d="M9.5 12l1.8 1.8 3.6-3.8" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
           </div>
@@ -164,7 +165,7 @@ const chapters = [
           <p class="chapter-desc">{{ ch.desc }}</p>
 
           <div class="chapter-foot">
-            <span>翻阅典籍</span>
+            <span>立即查看</span>
             <span class="chapter-arrow">→</span>
           </div>
         </a>
@@ -177,7 +178,7 @@ const chapters = [
         <span class="section-kicker">LIVE ARCHIVE</span>
         <h2 class="section-title">即时图鉴检索台</h2>
         <p class="section-desc">
-          所有古卷前置、常驻黑市售价与试炼门扉直接同步自整合包最新版本，输入关键词即可秒查。
+          所有古卷前置、常驻黑市售价、自定义祭坛与试炼门扉直接同步自整合包最新仓库，输入关键词即可秒查。
         </p>
       </div>
 
@@ -193,9 +194,10 @@ const chapters = [
       <div class="footer-inner">
         <div class="footer-brand">
           <span class="footer-title">菌染亵渎 · Fungal Infection : Blasphemy</span>
-          <span class="footer-note">整合包玩家典籍与实时图鉴库</span>
+          <span class="footer-note">整合包玩家百科与实时图鉴库 · 同步自官方仓库</span>
         </div>
         <div class="footer-links">
+          <a :href="withBase('/guides/')">七大百科</a>
           <a :href="withBase('/reference/scrolls')">古卷列表</a>
           <a :href="withBase('/reference/shops')">商店明细</a>
           <a :href="withBase('/reference/gateways')">门扉清单</a>
@@ -213,7 +215,6 @@ const chapters = [
   overflow-x: clip;
 }
 
-/* Hero Stage */
 .hero-stage {
   position: relative;
   min-height: 82vh;
@@ -242,7 +243,6 @@ const chapters = [
     linear-gradient(180deg, rgba(8, 7, 10, 0.62) 0%, rgba(8, 7, 10, 0.18) 38%, rgba(8, 7, 10, 0.96) 100%);
 }
 
-/* Drifting Spore Particles */
 .spore-layer {
   position: absolute;
   inset: 0;
@@ -268,27 +268,14 @@ const chapters = [
 .s6 { left: 88%; top: 52%; animation-delay: 3.3s; width: 5px; height: 5px; }
 
 @keyframes sporeFloat {
-  0% {
-    transform: translateY(20px) translateX(0) scale(0.7);
-    opacity: 0;
-  }
-  25% {
-    opacity: 0.75;
-  }
-  75% {
-    opacity: 0.45;
-  }
-  100% {
-    transform: translateY(-140px) translateX(22px) scale(1.25);
-    opacity: 0;
-  }
+  0% { transform: translateY(20px) translateX(0) scale(0.7); opacity: 0; }
+  25% { opacity: 0.75; }
+  75% { opacity: 0.45; }
+  100% { transform: translateY(-140px) translateX(22px) scale(1.25); opacity: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .spore {
-    animation: none;
-    display: none;
-  }
+  .spore { animation: none; display: none; }
 }
 
 .hero-inner {
@@ -328,7 +315,7 @@ const chapters = [
 
 .hero-title {
   margin: 0;
-  font-family: 'Noto Serif SC', serif;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
   font-size: clamp(3rem, 7vw, 4.9rem);
   font-weight: 900;
   letter-spacing: 0.14em;
@@ -342,7 +329,7 @@ const chapters = [
 
 .hero-en {
   margin: 10px 0 0;
-  font-family: 'Cinzel', serif;
+  font-family: 'Cinzel', Georgia, serif;
   font-size: clamp(0.85rem, 1.8vw, 1.1rem);
   letter-spacing: 0.34em;
   color: rgba(235, 208, 158, 0.78);
@@ -351,7 +338,7 @@ const chapters = [
 
 .hero-lead {
   margin: 24px 0 0;
-  max-width: 620px;
+  max-width: 640px;
   font-size: 1.02rem;
   line-height: 1.85;
   color: #d6cabd;
@@ -429,7 +416,6 @@ const chapters = [
   color: #f4e6ce !important;
 }
 
-/* Telemetry Bar */
 .telemetry-bar {
   margin-top: 48px;
   display: grid;
@@ -483,19 +469,12 @@ const chapters = [
 }
 
 @media (max-width: 640px) {
-  .telemetry-bar {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .telemetry-item:nth-child(2)::after {
-    display: none;
-  }
+  .telemetry-bar { grid-template-columns: repeat(2, 1fr); }
+  .telemetry-item:nth-child(2)::after { display: none; }
   .telemetry-item:nth-child(1),
-  .telemetry-item:nth-child(2) {
-    border-bottom: 1px solid rgba(207, 168, 107, 0.14);
-  }
+  .telemetry-item:nth-child(2) { border-bottom: 1px solid rgba(207, 168, 107, 0.14); }
 }
 
-/* Sections */
 .home-section {
   max-width: 1180px;
   margin: 0 auto;
@@ -518,7 +497,7 @@ const chapters = [
 
 .section-title {
   margin: 0;
-  font-family: 'Noto Serif SC', serif;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
   font-size: clamp(1.7rem, 3.2vw, 2.25rem);
   font-weight: 700;
   color: #f3e6cf;
@@ -527,13 +506,12 @@ const chapters = [
 
 .section-desc {
   margin: 10px auto 0;
-  max-width: 560px;
+  max-width: 580px;
   font-size: 0.95rem;
   color: #9e9188;
   line-height: 1.75;
 }
 
-/* Chapter Cards */
 .chapter-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -541,15 +519,11 @@ const chapters = [
 }
 
 @media (max-width: 1024px) {
-  .chapter-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  .chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px) {
-  .chapter-grid {
-    grid-template-columns: 1fr;
-  }
+  .chapter-grid { grid-template-columns: 1fr; }
 }
 
 .chapter-card {
@@ -583,9 +557,7 @@ const chapters = [
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5), 0 0 28px rgba(200, 55, 69, 0.14);
 }
 
-.chapter-card:hover::before {
-  opacity: 1;
-}
+.chapter-card:hover::before { opacity: 1; }
 
 .chapter-top {
   display: flex;
@@ -614,10 +586,7 @@ const chapters = [
   color: #ebd09e;
 }
 
-.chapter-icon-box svg {
-  width: 20px;
-  height: 20px;
-}
+.chapter-icon-box svg { width: 20px; height: 20px; }
 
 .accent-crimson .chapter-icon-box {
   background: rgba(200, 55, 69, 0.14);
@@ -635,7 +604,7 @@ const chapters = [
 
 .chapter-title {
   margin: 0 0 10px;
-  font-family: 'Noto Serif SC', serif;
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
   font-size: 1.18rem;
   font-weight: 700;
   color: #f3e7d3;
@@ -661,25 +630,12 @@ const chapters = [
   font-weight: 500;
 }
 
-.chapter-arrow {
-  transition: transform 0.2s ease;
-}
+.chapter-arrow { transition: transform 0.2s ease; }
+.chapter-card:hover .chapter-arrow { transform: translateX(4px); }
 
-.chapter-card:hover .chapter-arrow {
-  transform: translateX(4px);
-}
+.codex-preview-section { padding-bottom: 64px; }
+.codex-full-link { display: flex; justify-content: center; margin-top: 28px; }
 
-.codex-preview-section {
-  padding-bottom: 64px;
-}
-
-.codex-full-link {
-  display: flex;
-  justify-content: center;
-  margin-top: 28px;
-}
-
-/* Footer */
 .fib-footer {
   margin-top: 44px;
   border-top: 1px solid rgba(207, 168, 107, 0.14);
@@ -697,37 +653,10 @@ const chapters = [
   gap: 16px;
 }
 
-.footer-brand {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.footer-title {
-  font-family: 'Noto Serif SC', serif;
-  font-size: 0.94rem;
-  color: #dcc295;
-}
-
-.footer-note {
-  font-size: 0.78rem;
-  color: #776c64;
-}
-
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  font-size: 0.84rem;
-}
-
-.footer-links a {
-  color: #9e9188;
-  text-decoration: none;
-  transition: color 0.18s ease;
-}
-
-.footer-links a:hover {
-  color: #ebd09e;
-}
+.footer-brand { display: flex; flex-direction: column; gap: 3px; }
+.footer-title { font-family: 'Noto Serif SC', serif; font-size: 0.94rem; color: #dcc295; }
+.footer-note { font-size: 0.78rem; color: #776c64; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.84rem; }
+.footer-links a { color: #9e9188; text-decoration: none; transition: color 0.18s ease; }
+.footer-links a:hover { color: #ebd09e; }
 </style>

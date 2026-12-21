@@ -2,19 +2,19 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: '菌染亵渎 · FIB 典籍',
-  description: 'Fungal Infection : Blasphemy 官方整合包典籍、攻略与实时图鉴库',
+  description: 'Fungal Infection : Blasphemy 官方整合包百科、玩家攻略与实时图鉴库',
   lang: 'zh-CN',
   base: process.env.VITEPRESS_BASE || '/',
   appearance: 'force-dark',
   head: [
     ['meta', { name: 'theme-color', content: '#08070a' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
+    ['link', { rel: 'preconnect', href: 'https://fonts.loli.net' }],
+    ['link', { rel: 'preconnect', href: 'https://gstatic.loli.net', crossorigin: '' }],
     [
       'link',
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;700;900&display=swap'
+        href: 'https://fonts.loli.net/css2?family=Cinzel:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;700;900&display=swap'
       }
     ]
   ],
@@ -42,7 +42,8 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '图鉴检索', link: '/codex' },
-      { text: '玩法典籍', link: '/guides/' },
+      { text: '全站百科', link: '/guides/' },
+      { text: '避坑 FAQ', link: '/guides/progression-faq' },
       {
         text: '数据档案',
         items: [
@@ -55,13 +56,70 @@ export default defineConfig({
     sidebar: {
       '/guides/': [
         {
-          text: '核心玩法典籍',
+          text: '全站百科总览',
+          items: [{ text: '百科目录索引', link: '/guides/' }]
+        },
+        {
+          text: '1. 入门与进程总览',
+          collapsed: false,
           items: [
-            { text: '典籍总览', link: '/guides/' },
-            { text: '开局与生存指引', link: '/guides/getting-started' },
-            { text: '诡厄四层古卷与仪式', link: '/guides/goety-scrolls' },
-            { text: '黑市经济与商店体系', link: '/guides/economy-blackmarket' },
-            { text: '菌染生态与终局进阶', link: '/guides/fungal-survival' }
+            { text: '整合包介绍与特色', link: '/guides/intro' },
+            { text: '安装配置与联机指南', link: '/guides/install-multiplayer' },
+            { text: '前十日求生节奏', link: '/guides/first-10-days' },
+            { text: '任务进程、世界事件与避坑 FAQ', link: '/guides/progression-faq' }
+          ]
+        },
+        {
+          text: '2. 生存、生理与饮食',
+          collapsed: false,
+          items: [
+            { text: '体温、部位伤与恢复机制', link: '/guides/lso-survival' },
+            { text: '身体改造与菌丝共生', link: '/guides/body-modification' },
+            { text: '均衡饮食与多模组烹饪', link: '/guides/diet-cooking' }
+          ]
+        },
+        {
+          text: '3. 菌染生态与强敌图鉴',
+          collapsed: false,
+          items: [
+            { text: '孢子演化与反制法则', link: '/guides/spore-ecology' },
+            { text: '异端生物与自研扩展', link: '/guides/fib-heresy-mobs' },
+            { text: '永恒之门与强敌 Boss', link: '/guides/gateways-bosses' }
+          ]
+        },
+        {
+          text: '4. 枪械、近战与战术战斗',
+          collapsed: false,
+          items: [
+            { text: 'TACZ 枪械与弹药产线', link: '/guides/tacz-firearms' },
+            { text: '近战连击、潜行与处决', link: '/guides/melee-stealth-execution' },
+            { text: '护甲分级与附魔属性', link: '/guides/armor-enchanting' }
+          ]
+        },
+        {
+          text: '5. 工业、血肉与物流机动',
+          collapsed: false,
+          items: [
+            { text: '机械动力与弹药/冷链产线', link: '/guides/create-industry' },
+            { text: '血肉重铸与生物科技', link: '/guides/biomancy-biotech' },
+            { text: '仓储网络与海陆空载具', link: '/guides/storage-mobility' }
+          ]
+        },
+        {
+          text: '6. 禁忌魔法与饰品构筑',
+          collapsed: false,
+          items: [
+            { text: '诡厄四层古卷与自定义仪式', link: '/guides/goety-scrolls' },
+            { text: '神秘遗物、奇物与塔罗饰品', link: '/guides/relics-curios' }
+          ]
+        },
+        {
+          text: '7. 经济贸易、聚落与同伴',
+          collapsed: false,
+          items: [
+            { text: '黑市商店与现金流路线', link: '/guides/economy-blackmarket' },
+            { text: '敌对城镇、压制器与世界探索', link: '/guides/hostile-towns-exploration' },
+            { text: '世界建筑与车万女仆同伴', link: '/guides/companions-world' }
           ]
         }
       ],
