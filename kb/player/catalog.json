@@ -1,0 +1,2030 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-21T14:36:09.662287+00:00",
+  "entry_count": 214,
+  "entries": [
+    {
+      "kind": "scroll",
+      "id": "fib:soul_research_scroll",
+      "name": "初等灵魂知识",
+      "aliases": [
+        "初级灵魂知识",
+        "soul_research",
+        "fib:soul_research_scroll"
+      ],
+      "summary": "初等灵魂知识（古卷研究）：前置 无前置。 基础魔法理论，可掌握基础灵魂能量并制作简单物品。 [第1层 · 基础研究 | 不消耗] 前置：无（仪式线总起点）"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:scientific_scroll",
+      "name": "论:以科学体系重构黑魔法",
+      "aliases": [
+        "科学研究",
+        "scientific",
+        "fib:scientific_scroll"
+      ],
+      "summary": "论:以科学体系重构黑魔法（古卷研究）：前置 无前置。 用科学体系重构黑魔法。 [第1层 · 基础研究 | 不消耗] 前置：初等灵魂知识"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:forging_arts_scroll",
+      "name": "锻造之艺",
+      "aliases": [
+        "锻造之艺",
+        "forging_arts",
+        "fib:forging_arts_scroll"
+      ],
+      "summary": "锻造之艺（古卷研究）：前置 无前置。 记载承载非凡意义的神器与特殊工具图谱。 [第1层 · 基础研究 | 不消耗] 前置：初等灵魂知识"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:magic_tools_scroll",
+      "name": "研究二:魔法工具",
+      "aliases": [
+        "魔法工具",
+        "magic_tools",
+        "fib:magic_tools_scroll"
+      ],
+      "summary": "研究二:魔法工具（古卷研究）：前置 无前置。 用黑魔法赋能科技或研究工具。 [第1层 · 基础研究 | 不消耗] 前置：科学研究 + 进阶灵魂知识"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:summoning_scroll",
+      "name": "唤魔之卷",
+      "aliases": [
+        "唤魔",
+        "summoning",
+        "fib:summoning_scroll"
+      ],
+      "summary": "唤魔之卷（古卷研究）：前置 无前置。 召唤学，可学习召唤外物帮助作战。 [第1层 · 基础研究 | 不消耗] 前置：初等灵魂知识"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:elemental_magic_scroll",
+      "name": "元素魔导卷轴",
+      "aliases": [
+        "元素魔导",
+        "elemental_magic",
+        "fib:elemental_magic_scroll"
+      ],
+      "summary": "元素魔导卷轴（古卷研究）：前置 无前置。 表观元素魔法，掌握元素的力量。 [第1层 · 基础研究 | 不消耗] 前置：初等灵魂知识"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:advanced_soul_knowledge_scroll",
+      "name": "进阶灵魂知识",
+      "aliases": [
+        "进阶灵魂知识",
+        "advanced_soul_knowledge",
+        "fib:advanced_soul_knowledge_scroll"
+      ],
+      "summary": "进阶灵魂知识（古卷研究）：前置 无前置。 掌握复杂灵魂能量工具，将基础素材整合为高级装备。 [第1层 · 基础研究 | 不消耗] 前置：初等灵魂知识"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:elemental_creation_scroll",
+      "name": "元素创生之卷",
+      "aliases": [
+        "元素创生",
+        "elemental_creation",
+        "fib:elemental_creation_scroll"
+      ],
+      "summary": "元素创生之卷（古卷研究）：前置 无前置。 召唤元素造物（前置：唤魔卷轴+元素魔导卷轴）。 [第2层 · 越界桥梁 | 不消耗] 前置：唤魔卷轴 + 元素魔导卷轴"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:balance_scroll",
+      "name": "天平之卷",
+      "aliases": [
+        "天平",
+        "balance",
+        "fib:balance_scroll"
+      ],
+      "summary": "天平之卷（古卷研究）：前置 无前置。 建立施术者与承受者的连接，进行生命或能量交换。 [第1层 · 基础研究 | 不消耗] 前置：初等灵魂知识 掉落表：fibloot:gameplay/special/scrolls/tier2_bridge。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:reality_creation_scroll",
+      "name": "研究一:现实创生",
+      "aliases": [
+        "现实创生",
+        "reality_creation",
+        "fib:reality_creation_scroll"
+      ],
+      "summary": "研究一:现实创生（古卷研究）：前置 无前置。 结合微观理解，真实创造新生命。 [第2层 · 越界桥梁 | 不消耗] 前置：科学研究 + 天平卷轴 掉落表：fibloot:gameplay/special/scrolls/tier2_bridge。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:neural_invasion_scroll",
+      "name": "研究三:神经入侵",
+      "aliases": [
+        "神经入侵",
+        "neural_invasion",
+        "fib:neural_invasion_scroll"
+      ],
+      "summary": "研究三:神经入侵（古卷研究）：前置 无前置。 入侵生物神经进行破坏，可使其失去智能。 [第2层 · 越界桥梁 | 不消耗] 前置：现实创生 + 进阶灵魂知识 掉落表：fibloot:gameplay/special/scrolls/tier2_bridge。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:consciousness_takeover_scroll",
+      "name": "深度研究:意识接管",
+      "aliases": [
+        "意识接管",
+        "consciousness_takeover",
+        "fib:consciousness_takeover_scroll"
+      ],
+      "summary": "深度研究:意识接管（古卷研究）：前置 无前置。 重构神经链接，达成意识同步与共生。 [第2层 · 禁忌红线 | 不消耗] 前置：神经入侵 掉落表：fibloot:gameplay/special/scrolls/tier2_bridge。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:old_world_relic_scroll",
+      "name": "古卷:旧世遗藏",
+      "aliases": [
+        "旧世遗藏",
+        "old_world_relic",
+        "fib:old_world_relic_scroll"
+      ],
+      "summary": "古卷:旧世遗藏（古卷研究）：前置 无前置。 失落文明遗藏的神器铸造法。 [第3层 · 大世界古卷 | 阅读即消耗] 前置：现实创生 + 锻造之艺 掉落表：fibloot:gameplay/special/scrolls/tier3_ancient_dungeon。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:ancient_god_forging_fragment_scroll",
+      "name": "古卷:古神锻造残章",
+      "aliases": [
+        "古神锻造残章",
+        "ancient_god_forging_fragment",
+        "fib:ancient_god_forging_fragment_scroll"
+      ],
+      "summary": "古卷:古神锻造残章（古卷研究）：前置 无前置。 上古神明遗留的非凡工具锻造残章。 [第3层 · 大世界古卷 | 阅读即消耗] 前置：锻造之艺 + 魔法工具 掉落表：fibloot:gameplay/special/scrolls/tier3_ancient_dungeon。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:purgatory_scroll",
+      "name": "古卷:炼狱",
+      "aliases": [
+        "炼狱",
+        "purgatory",
+        "fib:purgatory_scroll"
+      ],
+      "summary": "古卷:炼狱（古卷研究）：前置 无前置。 承载古老权柄或概念的神器图谱。 [第3层 · 大世界古卷 | 阅读即消耗] 前置：元素创生 + 进阶灵魂知识 掉落表：fibloot:gameplay/special/scrolls/tier3_ancient_dungeon。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:demon_gate_scroll",
+      "name": "古卷:恶魔门扉",
+      "aliases": [
+        "恶魔门扉",
+        "demon_gate",
+        "fib:demon_gate_scroll"
+      ],
+      "summary": "古卷:恶魔门扉（古卷研究）：前置 无前置。 深渊造物的封印核心或召唤凭证。 [第3层 · 大世界古卷 | 阅读即消耗] 前置：唤魔卷轴 + 意识接管 掉落表：fibloot:gameplay/special/scrolls/tier3_nether_end。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:absolute_evil_scroll",
+      "name": "古卷:极恶",
+      "aliases": [
+        "极恶",
+        "absolute_evil",
+        "fib:absolute_evil_scroll"
+      ],
+      "summary": "古卷:极恶（古卷研究）：前置 无前置。 承载古老权柄或概念的神器图谱。 [第3层 · 大世界古卷 | 阅读即消耗] 前置：进阶灵魂知识 掉落表：fibloot:gameplay/special/scrolls/tier3_ancient_dungeon, fibloot:gameplay/special/scrolls/tier3_nether_end。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:stars_scroll",
+      "name": "古卷:星辰",
+      "aliases": [
+        "星辰",
+        "stars",
+        "fib:stars_scroll"
+      ],
+      "summary": "古卷:星辰（古卷研究）：前置 无前置。 承载古老权柄或概念的神器图谱。 [第3层 · 大世界古卷 | 阅读即消耗] 前置：元素创生 + 魔法工具 掉落表：fibloot:gameplay/special/scrolls/tier3_nether_end。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:apocalypse_scroll",
+      "name": "古卷:天启",
+      "aliases": [
+        "天启",
+        "apocalypse",
+        "fib:apocalypse_scroll"
+      ],
+      "summary": "古卷:天启（古卷研究）：前置 无前置。 天启的预言，记载了世界毁灭的真相与方法。 [第3层 · 末世古卷 | 阅读即消耗] 前置：星辰 + 极恶 掉落表：fibloot:gameplay/special/scrolls/tier4_endgame。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:human_glory_scroll",
+      "name": "新卷:人之光辉",
+      "aliases": [
+        "人之光辉",
+        "human_glory",
+        "fib:human_glory_scroll"
+      ],
+      "summary": "新卷:人之光辉（古卷研究）：前置 无前置。 那些无法被杀死的... [第4层 · 终极理念新卷 | 阅读即消耗] 前置：星辰 + 天平卷轴 + 旧世遗藏 掉落表：fibloot:gameplay/special/scrolls/tier4_endgame。"
+    },
+    {
+      "kind": "scroll",
+      "id": "fib:love_machine_flesh_scroll",
+      "name": "新卷:爱,机械,血肉",
+      "aliases": [
+        "爱，机械，血肉",
+        "love_machine_flesh",
+        "fib:love_machine_flesh_scroll"
+      ],
+      "summary": "新卷:爱,机械,血肉（古卷研究）：前置 无前置。 爱会让被爱之物生出血肉。 [第4层 · 终极理念新卷 | 阅读即消耗] 前置：意识接管 + 旧世遗藏 + 魔法工具 掉落表：fibloot:gameplay/special/scrolls/tier4_endgame。"
+    },
+    {
+      "kind": "ritual_type",
+      "id": "ritual:infect",
+      "name": "自定义仪式：infect",
+      "aliases": [
+        "infect",
+        "仪式"
+      ],
+      "summary": "仪式类型「infect」：祭坛周边 12 格内需摆放 2x spore:brain_remnants、spore:zoaholic、spore:outpost_watcher、4x spore:skull_soup、3x spore:heart_block、3x spore:cerebrum_block。"
+    },
+    {
+      "kind": "ritual_type",
+      "id": "ritual:star",
+      "name": "自定义仪式：star",
+      "aliases": [
+        "star",
+        "仪式"
+      ],
+      "summary": "仪式类型「star」：祭坛周边 12 格内需摆放 12x enigmaticlegacy:astral_block、16x create:experience_block。"
+    },
+    {
+      "kind": "ritual_type",
+      "id": "ritual:research",
+      "name": "自定义仪式：research",
+      "aliases": [
+        "research",
+        "仪式"
+      ],
+      "summary": "仪式类型「research」：祭坛周边 12 格内需摆放 minecraft:lectern。"
+    },
+    {
+      "kind": "ritual_type",
+      "id": "ritual:basic",
+      "name": "自定义仪式：basic",
+      "aliases": [
+        "basic",
+        "仪式"
+      ],
+      "summary": "仪式类型「basic」：祭坛周边 12 格内需摆放 。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:anglers_hat",
+      "name": "artifacts:anglers_hat",
+      "aliases": [
+        "artifacts:anglers_hat"
+      ],
+      "summary": "artifacts:anglers_hat：可在 【T2-T3】奇物饰品交易所(购买: 6 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:aqua_dashers",
+      "name": "artifacts:aqua_dashers",
+      "aliases": [
+        "artifacts:aqua_dashers"
+      ],
+      "summary": "artifacts:aqua_dashers：可在 【T2-T3】奇物饰品交易所(购买: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:bunny_hoppers",
+      "name": "artifacts:bunny_hoppers",
+      "aliases": [
+        "artifacts:bunny_hoppers"
+      ],
+      "summary": "artifacts:bunny_hoppers：可在 【T2-T3】奇物饰品交易所(购买: 6 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:charm_of_sinking",
+      "name": "artifacts:charm_of_sinking",
+      "aliases": [
+        "artifacts:charm_of_sinking"
+      ],
+      "summary": "artifacts:charm_of_sinking：可在 【T2-T3】奇物饰品交易所(购买: 8 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:digging_claws",
+      "name": "artifacts:digging_claws",
+      "aliases": [
+        "artifacts:digging_claws"
+      ],
+      "summary": "artifacts:digging_claws：可在 【T2-T3】奇物饰品交易所(购买: 5 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:flippers",
+      "name": "artifacts:flippers",
+      "aliases": [
+        "artifacts:flippers"
+      ],
+      "summary": "artifacts:flippers：可在 【T2-T3】奇物饰品交易所(购买: 8 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:golden_hook",
+      "name": "artifacts:golden_hook",
+      "aliases": [
+        "artifacts:golden_hook"
+      ],
+      "summary": "artifacts:golden_hook：可在 【T2-T3】奇物饰品交易所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:night_vision_goggles",
+      "name": "artifacts:night_vision_goggles",
+      "aliases": [
+        "artifacts:night_vision_goggles"
+      ],
+      "summary": "artifacts:night_vision_goggles：可在 【T2-T3】奇物饰品交易所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:novelty_drinking_hat",
+      "name": "artifacts:novelty_drinking_hat",
+      "aliases": [
+        "artifacts:novelty_drinking_hat"
+      ],
+      "summary": "artifacts:novelty_drinking_hat：可在 【T2-T3】奇物饰品交易所(购买: 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:onion_ring",
+      "name": "artifacts:onion_ring",
+      "aliases": [
+        "artifacts:onion_ring"
+      ],
+      "summary": "artifacts:onion_ring：可在 【T2-T3】奇物饰品交易所(购买: 3 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:pickaxe_heater",
+      "name": "artifacts:pickaxe_heater",
+      "aliases": [
+        "artifacts:pickaxe_heater"
+      ],
+      "summary": "artifacts:pickaxe_heater：可在 【T2-T3】奇物饰品交易所(购买: 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:plastic_drinking_hat",
+      "name": "artifacts:plastic_drinking_hat",
+      "aliases": [
+        "artifacts:plastic_drinking_hat"
+      ],
+      "summary": "artifacts:plastic_drinking_hat：可在 【T2-T3】奇物饰品交易所(购买: 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:rooted_boots",
+      "name": "artifacts:rooted_boots",
+      "aliases": [
+        "artifacts:rooted_boots"
+      ],
+      "summary": "artifacts:rooted_boots：可在 【T2-T3】奇物饰品交易所(购买: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:snorkel",
+      "name": "artifacts:snorkel",
+      "aliases": [
+        "artifacts:snorkel"
+      ],
+      "summary": "artifacts:snorkel：可在 【T2-T3】奇物饰品交易所(购买: 6 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:snowshoes",
+      "name": "artifacts:snowshoes",
+      "aliases": [
+        "artifacts:snowshoes"
+      ],
+      "summary": "artifacts:snowshoes：可在 【T2-T3】奇物饰品交易所(购买: 5 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:steadfast_spikes",
+      "name": "artifacts:steadfast_spikes",
+      "aliases": [
+        "artifacts:steadfast_spikes"
+      ],
+      "summary": "artifacts:steadfast_spikes：可在 【T2-T3】奇物饰品交易所(购买: 5 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "artifacts:universal_attractor",
+      "name": "artifacts:universal_attractor",
+      "aliases": [
+        "artifacts:universal_attractor"
+      ],
+      "summary": "artifacts:universal_attractor：可在 【T2-T3】奇物饰品交易所(购买: 5 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "biomancy:cleansing_serum",
+      "name": "biomancy:cleansing_serum",
+      "aliases": [
+        "biomancy:cleansing_serum"
+      ],
+      "summary": "biomancy:cleansing_serum：可在 【T2-T3】生化战地医疗站(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "biomancy:flesh_bits",
+      "name": "biomancy:flesh_bits",
+      "aliases": [
+        "biomancy:flesh_bits"
+      ],
+      "summary": "biomancy:flesh_bits：可在 【T2-T3】生化战地医疗站(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "biomancy:healing_additive",
+      "name": "biomancy:healing_additive",
+      "aliases": [
+        "biomancy:healing_additive"
+      ],
+      "summary": "biomancy:healing_additive：可在 【T2-T3】生化战地医疗站(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "biomancy:living_flesh",
+      "name": "biomancy:living_flesh",
+      "aliases": [
+        "biomancy:living_flesh"
+      ],
+      "summary": "biomancy:living_flesh：可在 【T2-T3】生化战地医疗站(购买: 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "biomancy:nutrient_paste",
+      "name": "biomancy:nutrient_paste",
+      "aliases": [
+        "biomancy:nutrient_paste"
+      ],
+      "summary": "biomancy:nutrient_paste：可在 【T2-T3】生化战地医疗站(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:andesite_alloy",
+      "name": "create:andesite_alloy",
+      "aliases": [
+        "create:andesite_alloy"
+      ],
+      "summary": "create:andesite_alloy：可在 【T2】工业基建援助所(购买: 6 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:andesite_alloy_block",
+      "name": "create:andesite_alloy_block",
+      "aliases": [
+        "create:andesite_alloy_block"
+      ],
+      "summary": "create:andesite_alloy_block：可在 工业产品回收(回收: 8 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:andesite_casing",
+      "name": "create:andesite_casing",
+      "aliases": [
+        "create:andesite_casing"
+      ],
+      "summary": "create:andesite_casing：可在 【T2】工业基建援助所(购买: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:belt_connector",
+      "name": "create:belt_connector",
+      "aliases": [
+        "create:belt_connector"
+      ],
+      "summary": "create:belt_connector：可在 【T2】工业基建援助所(购买: 6 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:blaze_burner",
+      "name": "create:blaze_burner",
+      "aliases": [
+        "create:blaze_burner"
+      ],
+      "summary": "create:blaze_burner：可在 【T2】工业基建援助所(购买: 3 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:blaze_cake",
+      "name": "create:blaze_cake",
+      "aliases": [
+        "create:blaze_cake"
+      ],
+      "summary": "create:blaze_cake：可在 工业产品回收(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:brass_block",
+      "name": "create:brass_block",
+      "aliases": [
+        "create:brass_block"
+      ],
+      "summary": "create:brass_block：可在 工业产品回收(回收: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:brass_funnel",
+      "name": "create:brass_funnel",
+      "aliases": [
+        "create:brass_funnel"
+      ],
+      "summary": "create:brass_funnel：可在 【T2】工业基建援助所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:brass_ingot",
+      "name": "create:brass_ingot",
+      "aliases": [
+        "create:brass_ingot"
+      ],
+      "summary": "create:brass_ingot：可在 【T2】工业基建援助所(购买: 3 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:cogwheel",
+      "name": "create:cogwheel",
+      "aliases": [
+        "create:cogwheel"
+      ],
+      "summary": "create:cogwheel：可在 【T2】工业基建援助所(购买: 4 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:crushing_wheel",
+      "name": "create:crushing_wheel",
+      "aliases": [
+        "create:crushing_wheel"
+      ],
+      "summary": "create:crushing_wheel：可在 【T2】工业基建援助所(购买: 4 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:electron_tube",
+      "name": "create:electron_tube",
+      "aliases": [
+        "create:electron_tube"
+      ],
+      "summary": "create:electron_tube：可在 【T2】工业基建援助所(购买: 3 金币)；工业产品回收(回收: 1 金币 + 2 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:experience_block",
+      "name": "create:experience_block",
+      "aliases": [
+        "create:experience_block"
+      ],
+      "summary": "create:experience_block：可在 工业产品回收(回收: 1 铁币 + 2 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:mechanical_arm",
+      "name": "create:mechanical_arm",
+      "aliases": [
+        "create:mechanical_arm"
+      ],
+      "summary": "create:mechanical_arm：可在 【T2】工业基建援助所(购买: 2 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:mechanical_crafter",
+      "name": "create:mechanical_crafter",
+      "aliases": [
+        "create:mechanical_crafter"
+      ],
+      "summary": "create:mechanical_crafter：可在 【T2】工业基建援助所(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:mechanical_drill",
+      "name": "create:mechanical_drill",
+      "aliases": [
+        "create:mechanical_drill"
+      ],
+      "summary": "create:mechanical_drill：可在 【T2】工业基建援助所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:mechanical_harvester",
+      "name": "create:mechanical_harvester",
+      "aliases": [
+        "create:mechanical_harvester"
+      ],
+      "summary": "create:mechanical_harvester：可在 【T2】工业基建援助所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:mechanical_mixer",
+      "name": "create:mechanical_mixer",
+      "aliases": [
+        "create:mechanical_mixer"
+      ],
+      "summary": "create:mechanical_mixer：可在 【T2】工业基建援助所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:mechanical_press",
+      "name": "create:mechanical_press",
+      "aliases": [
+        "create:mechanical_press"
+      ],
+      "summary": "create:mechanical_press：可在 【T2】工业基建援助所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:mechanical_saw",
+      "name": "create:mechanical_saw",
+      "aliases": [
+        "create:mechanical_saw"
+      ],
+      "summary": "create:mechanical_saw：可在 【T2】工业基建援助所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:potato_cannon",
+      "name": "create:potato_cannon",
+      "aliases": [
+        "create:potato_cannon"
+      ],
+      "summary": "create:potato_cannon：可在 【T2】城防与军需补给站(购买: 1 绿宝石币 + 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:precision_mechanism",
+      "name": "create:precision_mechanism",
+      "aliases": [
+        "create:precision_mechanism"
+      ],
+      "summary": "create:precision_mechanism：可在 【T2】工业基建援助所(购买: 1 绿宝石币)；工业产品回收(回收: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:railway_casing",
+      "name": "create:railway_casing",
+      "aliases": [
+        "create:railway_casing"
+      ],
+      "summary": "create:railway_casing：可在 工业产品回收(回收: 1 金币 + 6 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:rotation_speed_controller",
+      "name": "create:rotation_speed_controller",
+      "aliases": [
+        "create:rotation_speed_controller"
+      ],
+      "summary": "create:rotation_speed_controller：可在 【T2】工业基建援助所(购买: 3 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:shaft",
+      "name": "create:shaft",
+      "aliases": [
+        "create:shaft"
+      ],
+      "summary": "create:shaft：可在 【T2】工业基建援助所(购买: 3 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:smart_chute",
+      "name": "create:smart_chute",
+      "aliases": [
+        "create:smart_chute"
+      ],
+      "summary": "create:smart_chute：可在 【T2】工业基建援助所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create:sturdy_sheet",
+      "name": "create:sturdy_sheet",
+      "aliases": [
+        "create:sturdy_sheet"
+      ],
+      "summary": "create:sturdy_sheet：可在 【T2】城防与军需补给站(购买: 3 金币)；工业产品回收(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "create_enchantment_industry:hyper_experience_bottle",
+      "name": "create_enchantment_industry:hyper_experience_bottle",
+      "aliases": [
+        "create_enchantment_industry:hyper_experience_bottle"
+      ],
+      "summary": "create_enchantment_industry:hyper_experience_bottle：可在 【T3】神秘与试炼黑市(以物换物: legendarysurvivaloverhaul:heart_fragment×6)；工业产品回收(回收: 1 铁币 + 8 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:barbed_wire",
+      "name": "createaddition:barbed_wire",
+      "aliases": [
+        "createaddition:barbed_wire"
+      ],
+      "summary": "createaddition:barbed_wire：可在 【T2】城防与军需补给站(购买: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:capacitor",
+      "name": "createaddition:capacitor",
+      "aliases": [
+        "createaddition:capacitor"
+      ],
+      "summary": "createaddition:capacitor：可在 【T2】城防与军需补给站(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:copper_spool",
+      "name": "createaddition:copper_spool",
+      "aliases": [
+        "createaddition:copper_spool"
+      ],
+      "summary": "createaddition:copper_spool：可在 【T2】工业基建援助所(购买: 6 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:electric_motor",
+      "name": "createaddition:electric_motor",
+      "aliases": [
+        "createaddition:electric_motor"
+      ],
+      "summary": "createaddition:electric_motor：可在 【T2】工业基建援助所(购买: 1 绿宝石币 + 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:gold_spool",
+      "name": "createaddition:gold_spool",
+      "aliases": [
+        "createaddition:gold_spool"
+      ],
+      "summary": "createaddition:gold_spool：可在 【T2】工业基建援助所(购买: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:large_connector",
+      "name": "createaddition:large_connector",
+      "aliases": [
+        "createaddition:large_connector"
+      ],
+      "summary": "createaddition:large_connector：可在 【T2】工业基建援助所(购买: 5 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:modular_accumulator",
+      "name": "createaddition:modular_accumulator",
+      "aliases": [
+        "createaddition:modular_accumulator"
+      ],
+      "summary": "createaddition:modular_accumulator：可在 【T2】工业基建援助所(购买: 2 绿宝石币)。 [电力核心] 模块化蓄电池，构筑防线、充能设备与自动化产线的标准储能模块"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createaddition:tesla_coil",
+      "name": "createaddition:tesla_coil",
+      "aliases": [
+        "createaddition:tesla_coil"
+      ],
+      "summary": "createaddition:tesla_coil：可在 【T2】城防与军需补给站(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createdieselgenerators:chemical_sprayer",
+      "name": "createdieselgenerators:chemical_sprayer",
+      "aliases": [
+        "createdieselgenerators:chemical_sprayer"
+      ],
+      "summary": "createdieselgenerators:chemical_sprayer：可在 【T2】城防与军需补给站(购买: 2 绿宝石币 + 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createdieselgenerators:chemical_sprayer_lighter",
+      "name": "createdieselgenerators:chemical_sprayer_lighter",
+      "aliases": [
+        "createdieselgenerators:chemical_sprayer_lighter"
+      ],
+      "summary": "createdieselgenerators:chemical_sprayer_lighter：可在 【T2】城防与军需补给站(购买: 2 绿宝石币 + 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createdieselgenerators:chemical_turret",
+      "name": "createdieselgenerators:chemical_turret",
+      "aliases": [
+        "createdieselgenerators:chemical_turret"
+      ],
+      "summary": "createdieselgenerators:chemical_turret：可在 【T2】城防与军需补给站(购买: 3 绿宝石币 + 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "createdieselgenerators:diesel_bucket",
+      "name": "createdieselgenerators:diesel_bucket",
+      "aliases": [
+        "createdieselgenerators:diesel_bucket"
+      ],
+      "summary": "createdieselgenerators:diesel_bucket：可在 【T2】工业基建援助所(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "easy_villagers:villager",
+      "name": "easy_villagers:villager",
+      "aliases": [
+        "easy_villagers:villager"
+      ],
+      "summary": "easy_villagers:villager：可在 回收商店(minecraft)(回收: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "enigmaticlegacy:astral_dust",
+      "name": "enigmaticlegacy:astral_dust",
+      "aliases": [
+        "enigmaticlegacy:astral_dust"
+      ],
+      "summary": "enigmaticlegacy:astral_dust：可在 【T3】神秘与试炼黑市(购买: 2 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "enigmaticlegacy:evil_essence",
+      "name": "enigmaticlegacy:evil_essence",
+      "aliases": [
+        "enigmaticlegacy:evil_essence"
+      ],
+      "summary": "enigmaticlegacy:evil_essence：可在 【T3】神秘与试炼黑市(购买: 3 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "enigmaticlegacy:ichor_bottle",
+      "name": "enigmaticlegacy:ichor_bottle",
+      "aliases": [
+        "enigmaticlegacy:ichor_bottle"
+      ],
+      "summary": "enigmaticlegacy:ichor_bottle：可在 【T3】神秘与试炼黑市(以物换物: goety:unholy_blood×2 + spore:mutated_heart×2)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib:cooling_unit",
+      "name": "冷却单元",
+      "aliases": [
+        "fib:cooling_unit"
+      ],
+      "summary": "冷却单元：可在 工业产品回收(回收: 2 绿宝石币)。 [核心组件] 低温冷却单元，制造 CDU 低温防御装置的关键核心 制造链路：杂质气体压块液化得液氨 → 搭配冰罐/压力罐/坚固板/电路板动力合成"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib:pressed_powder",
+      "name": "压制火药",
+      "aliases": [
+        "fib:pressed_powder"
+      ],
+      "summary": "压制火药：可在 【T2】城防与军需补给站(购买: 6 铁币)；工业产品回收(回收: 3 金币 + 8 铁币)。 [高能装药] 大口径弹药与 C4炸药的核心推进剂 来源：4×精密火药在压块机中压制成型"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib:primer",
+      "name": "底火",
+      "aliases": [
+        "fib:primer"
+      ],
+      "summary": "底火：可在 【T2】城防与军需补给站(购买: 6 铁币)；工业产品回收(回收: 1 金币 + 5 铁币)。 [弹药组件] 子弹底火，弹药流水线必备点火部件"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:basic_hook",
+      "name": "fib_mod:basic_hook",
+      "aliases": [
+        "fib_mod:basic_hook"
+      ],
+      "summary": "fib_mod:basic_hook：可在 【T1】幸存者救助站(购买: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:canned_mushrooms",
+      "name": "fib_mod:canned_mushrooms",
+      "aliases": [
+        "fib_mod:canned_mushrooms"
+      ],
+      "summary": "fib_mod:canned_mushrooms：可在 【T1】幸存者救助站(购买: 6 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:modular_turret",
+      "name": "fib_mod:modular_turret",
+      "aliases": [
+        "fib_mod:modular_turret"
+      ],
+      "summary": "fib_mod:modular_turret：可在 【T2】城防与军需补给站(购买: 4 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:turret_flame",
+      "name": "fib_mod:turret_flame",
+      "aliases": [
+        "fib_mod:turret_flame"
+      ],
+      "summary": "fib_mod:turret_flame：可在 【T2】城防与军需补给站(购买: 3 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:turret_module_armor_plate",
+      "name": "fib_mod:turret_module_armor_plate",
+      "aliases": [
+        "fib_mod:turret_module_armor_plate"
+      ],
+      "summary": "fib_mod:turret_module_armor_plate：可在 【T2】城防与军需补给站(购买: 2 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:turret_module_auto_feed",
+      "name": "fib_mod:turret_module_auto_feed",
+      "aliases": [
+        "fib_mod:turret_module_auto_feed"
+      ],
+      "summary": "fib_mod:turret_module_auto_feed：可在 【T2】城防与军需补给站(购买: 2 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:turret_module_cooling",
+      "name": "fib_mod:turret_module_cooling",
+      "aliases": [
+        "fib_mod:turret_module_cooling"
+      ],
+      "summary": "fib_mod:turret_module_cooling：可在 【T2】城防与军需补给站(购买: 2 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "fib_mod:turret_rifle",
+      "name": "fib_mod:turret_rifle",
+      "aliases": [
+        "fib_mod:turret_rifle"
+      ],
+      "summary": "fib_mod:turret_rifle：可在 【T2】城防与军需补给站(购买: 2 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety:cursed_ingot",
+      "name": "goety:cursed_ingot",
+      "aliases": [
+        "goety:cursed_ingot"
+      ],
+      "summary": "goety:cursed_ingot：可在 【T3】神秘与试炼黑市(购买: 1 绿宝石币)；回收商店(goety)(回收: 8 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety:dark_ingot",
+      "name": "goety:dark_ingot",
+      "aliases": [
+        "goety:dark_ingot"
+      ],
+      "summary": "goety:dark_ingot：可在 【T3】神秘与试炼黑市(购买: 3 绿宝石币)；回收商店(goety)(回收: 3 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety:ectoplasm",
+      "name": "goety:ectoplasm",
+      "aliases": [
+        "goety:ectoplasm"
+      ],
+      "summary": "goety:ectoplasm：可在 【T3】神秘与试炼黑市(购买: 3 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety:empty_focus",
+      "name": "goety:empty_focus",
+      "aliases": [
+        "goety:empty_focus"
+      ],
+      "summary": "goety:empty_focus：可在 【T3】神秘与试炼黑市(购买: 1 绿宝石币)；回收商店(goety)(回收: 1 铁币 + 6 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety:magic_emerald",
+      "name": "goety:magic_emerald",
+      "aliases": [
+        "goety:magic_emerald"
+      ],
+      "summary": "goety:magic_emerald：可在 【T3】神秘与试炼黑市(购买: 2 绿宝石币)；回收商店(goety)(回收: 2 铁币 + 6 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety:void_bottle",
+      "name": "goety:void_bottle",
+      "aliases": [
+        "goety:void_bottle"
+      ],
+      "summary": "goety:void_bottle：可在 【T3】神秘与试炼黑市(购买: 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety_revelation:ascension_halo",
+      "name": "goety_revelation:ascension_halo",
+      "aliases": [
+        "goety_revelation:ascension_halo"
+      ],
+      "summary": "goety_revelation:ascension_halo：可在 回收商店(goety)(回收: 1 钻石币)。 晋升之环 — 击败亚波伦必掉的终极启示录头饰。 【神格被动】单次限伤 20、魂耗 1/4、咏唱 ×4、下界 50% 减伤、熔岩行走及 30 分钟冷却锁血免死。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "goety_revelation:broken_halo",
+      "name": "goety_revelation:broken_halo",
+      "aliases": [
+        "goety_revelation:broken_halo"
+      ],
+      "summary": "goety_revelation:broken_halo：可在 回收商店(goety)(回收: 3 钻石币)。 破碎之环 — 召唤终局 Boss「亚波伦」的核心头饰媒介。 【获取】击败下界使徒 2.5% 掉落，或在阅读禁忌卷轴后经仪式献祭使徒获得。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:bandage",
+      "name": "legendarysurvivaloverhaul:bandage",
+      "aliases": [
+        "legendarysurvivaloverhaul:bandage"
+      ],
+      "summary": "legendarysurvivaloverhaul:bandage：可在 【T1】幸存者救助站(购买: 2 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:healing_herbs",
+      "name": "legendarysurvivaloverhaul:healing_herbs",
+      "aliases": [
+        "legendarysurvivaloverhaul:healing_herbs"
+      ],
+      "summary": "legendarysurvivaloverhaul:healing_herbs：可在 【T1】幸存者救助站(购买: 2 铁币)。 治愈草药 — 开局最廉价的四肢部位回血消耗品。 由任意 2 种子 + 2 花朵合成，缺羊毛做绷带前务必随身常备，防止头部/躯干归零暴毙。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:heart_container",
+      "name": "legendarysurvivaloverhaul:heart_container",
+      "aliases": [
+        "legendarysurvivaloverhaul:heart_container"
+      ],
+      "summary": "legendarysurvivaloverhaul:heart_container：可在 【T2-T3】生化战地医疗站(以物换物: spore:mutated_heart×2 + biomancy:living_flesh×4)；回收商店(传说生存)(回收: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:heart_fragment",
+      "name": "legendarysurvivaloverhaul:heart_fragment",
+      "aliases": [
+        "legendarysurvivaloverhaul:heart_fragment"
+      ],
+      "summary": "legendarysurvivaloverhaul:heart_fragment：可在 回收商店(传说生存)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:heart_fruit",
+      "name": "legendarysurvivaloverhaul:heart_fruit",
+      "aliases": [
+        "legendarysurvivaloverhaul:heart_fruit"
+      ],
+      "summary": "legendarysurvivaloverhaul:heart_fruit：可在 【T2-T3】生化战地医疗站(购买: 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:ice_fern_leaf",
+      "name": "legendarysurvivaloverhaul:ice_fern_leaf",
+      "aliases": [
+        "legendarysurvivaloverhaul:ice_fern_leaf"
+      ],
+      "summary": "legendarysurvivaloverhaul:ice_fern_leaf：可在 【T1】幸存者救助站(购买: 3 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:medikit",
+      "name": "legendarysurvivaloverhaul:medikit",
+      "aliases": [
+        "legendarysurvivaloverhaul:medikit"
+      ],
+      "summary": "legendarysurvivaloverhaul:medikit：可在 【T2-T3】生化战地医疗站(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:morphine",
+      "name": "legendarysurvivaloverhaul:morphine",
+      "aliases": [
+        "legendarysurvivaloverhaul:morphine"
+      ],
+      "summary": "legendarysurvivaloverhaul:morphine：可在 【T2-T3】生化战地医疗站(购买: 2 金币)。 止痛针 — 紧急压制部位重伤带来的负面瘫痪效果。 战斗中肢体残血时可先打止痛针保命脱战，再安全使用绷带或急救包恢复部位血量。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:plaster",
+      "name": "legendarysurvivaloverhaul:plaster",
+      "aliases": [
+        "legendarysurvivaloverhaul:plaster"
+      ],
+      "summary": "legendarysurvivaloverhaul:plaster：可在 【T1】幸存者救助站(购买: 2 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:shield_container",
+      "name": "legendarysurvivaloverhaul:shield_container",
+      "aliases": [
+        "legendarysurvivaloverhaul:shield_container"
+      ],
+      "summary": "legendarysurvivaloverhaul:shield_container：可在 【T2-T3】生化战地医疗站(以物换物: spore:armor_fragment×4 + spore:shield_fragment×2)；回收商店(传说生存)(回收: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:sun_fern_leaf",
+      "name": "legendarysurvivaloverhaul:sun_fern_leaf",
+      "aliases": [
+        "legendarysurvivaloverhaul:sun_fern_leaf"
+      ],
+      "summary": "legendarysurvivaloverhaul:sun_fern_leaf：可在 【T1】幸存者救助站(购买: 3 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "legendarysurvivaloverhaul:thermometer",
+      "name": "legendarysurvivaloverhaul:thermometer",
+      "aliases": [
+        "legendarysurvivaloverhaul:thermometer"
+      ],
+      "summary": "legendarysurvivaloverhaul:thermometer：可在 【T1】幸存者救助站(购买: 4 铁币)。 温度计 — 精确监测环境与当前体感温度。 可直接装备在 Curios 饰品栏 中，常驻 HUD 显示实时温度数值。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:blaze_rod",
+      "name": "minecraft:blaze_rod",
+      "aliases": [
+        "minecraft:blaze_rod"
+      ],
+      "summary": "minecraft:blaze_rod：可在 回收商店(minecraft)(回收: 1 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:bread",
+      "name": "minecraft:bread",
+      "aliases": [
+        "minecraft:bread"
+      ],
+      "summary": "minecraft:bread：可在 【T1】幸存者救助站(购买: 免费)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:campfire",
+      "name": "minecraft:campfire",
+      "aliases": [
+        "minecraft:campfire"
+      ],
+      "summary": "minecraft:campfire：可在 【T1】幸存者救助站(购买: 免费)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:coal",
+      "name": "minecraft:coal",
+      "aliases": [
+        "minecraft:coal"
+      ],
+      "summary": "minecraft:coal：可在 【T1】幸存者救助站(购买: 6 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:copper_ingot",
+      "name": "minecraft:copper_ingot",
+      "aliases": [
+        "minecraft:copper_ingot"
+      ],
+      "summary": "minecraft:copper_ingot：可在 【T1】幸存者救助站(购买: 4 铁币)；回收商店(minecraft)(回收: 8 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:crying_obsidian",
+      "name": "minecraft:crying_obsidian",
+      "aliases": [
+        "minecraft:crying_obsidian"
+      ],
+      "summary": "minecraft:crying_obsidian：可在 【T3】神秘与试炼黑市(购买: 3 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:diamond",
+      "name": "minecraft:diamond",
+      "aliases": [
+        "minecraft:diamond"
+      ],
+      "summary": "minecraft:diamond：可在 回收商店(minecraft)(回收: 1 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:dragon_breath",
+      "name": "minecraft:dragon_breath",
+      "aliases": [
+        "minecraft:dragon_breath"
+      ],
+      "summary": "minecraft:dragon_breath：可在 回收商店(minecraft)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:echo_shard",
+      "name": "minecraft:echo_shard",
+      "aliases": [
+        "minecraft:echo_shard"
+      ],
+      "summary": "minecraft:echo_shard：可在 回收商店(minecraft)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:emerald",
+      "name": "minecraft:emerald",
+      "aliases": [
+        "minecraft:emerald"
+      ],
+      "summary": "minecraft:emerald：可在 回收商店(minecraft)(回收: 1 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:enchanted_golden_apple",
+      "name": "minecraft:enchanted_golden_apple",
+      "aliases": [
+        "minecraft:enchanted_golden_apple"
+      ],
+      "summary": "minecraft:enchanted_golden_apple：可在 【T3】神秘与试炼黑市(购买: 4 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:ender_eye",
+      "name": "minecraft:ender_eye",
+      "aliases": [
+        "minecraft:ender_eye"
+      ],
+      "summary": "minecraft:ender_eye：可在 【T3】神秘与试炼黑市(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:ender_pearl",
+      "name": "minecraft:ender_pearl",
+      "aliases": [
+        "minecraft:ender_pearl"
+      ],
+      "summary": "minecraft:ender_pearl：可在 【T3】神秘与试炼黑市(购买: 3 金币)；回收商店(minecraft)(回收: 1 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:ghast_tear",
+      "name": "minecraft:ghast_tear",
+      "aliases": [
+        "minecraft:ghast_tear"
+      ],
+      "summary": "minecraft:ghast_tear：可在 回收商店(minecraft)(回收: 1 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:gold_ingot",
+      "name": "minecraft:gold_ingot",
+      "aliases": [
+        "minecraft:gold_ingot"
+      ],
+      "summary": "minecraft:gold_ingot：可在 回收商店(minecraft)(回收: 8 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:gunpowder",
+      "name": "minecraft:gunpowder",
+      "aliases": [
+        "minecraft:gunpowder"
+      ],
+      "summary": "minecraft:gunpowder：可在 【T1】幸存者救助站(购买: 5 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:iron_ingot",
+      "name": "minecraft:iron_ingot",
+      "aliases": [
+        "minecraft:iron_ingot"
+      ],
+      "summary": "minecraft:iron_ingot：可在 【T1】幸存者救助站(购买: 5 铁币)；回收商店(minecraft)(回收: 8 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:lapis_lazuli",
+      "name": "minecraft:lapis_lazuli",
+      "aliases": [
+        "minecraft:lapis_lazuli"
+      ],
+      "summary": "minecraft:lapis_lazuli：可在 回收商店(minecraft)(回收: 8 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:nether_star",
+      "name": "minecraft:nether_star",
+      "aliases": [
+        "minecraft:nether_star"
+      ],
+      "summary": "minecraft:nether_star：可在 【T3】神秘与试炼黑市(以物换物: goety_revelation:broken_halo×2 + enigmaticlegacy:evil_essence×4)；回收商店(minecraft)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:netherite_ingot",
+      "name": "minecraft:netherite_ingot",
+      "aliases": [
+        "minecraft:netherite_ingot"
+      ],
+      "summary": "minecraft:netherite_ingot：可在 回收商店(minecraft)(回收: 3 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:obsidian",
+      "name": "minecraft:obsidian",
+      "aliases": [
+        "minecraft:obsidian"
+      ],
+      "summary": "minecraft:obsidian：可在 【T2】城防与军需补给站(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:redstone",
+      "name": "minecraft:redstone",
+      "aliases": [
+        "minecraft:redstone"
+      ],
+      "summary": "minecraft:redstone：可在 回收商店(minecraft)(回收: 8 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "minecraft:torch",
+      "name": "minecraft:torch",
+      "aliases": [
+        "minecraft:torch"
+      ],
+      "summary": "minecraft:torch：可在 【T1】幸存者救助站(购买: 4 铜币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "morerelics:depleted_spool",
+      "name": "枯竭线轴",
+      "aliases": [
+        "morerelics:depleted_spool"
+      ],
+      "summary": "枯竭线轴：可在 【T2-T3】奇物饰品交易所(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "morerelics:eject_button",
+      "name": "弹射按钮",
+      "aliases": [
+        "morerelics:eject_button"
+      ],
+      "summary": "弹射按钮：可在 【T2-T3】奇物饰品交易所(购买: 4 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "morerelics:gravitum_strider",
+      "name": "引力行者",
+      "aliases": [
+        "morerelics:gravitum_strider"
+      ],
+      "summary": "引力行者：可在 【T2-T3】奇物饰品交易所(购买: 6 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "relics:amphibian_boot",
+      "name": "relics:amphibian_boot",
+      "aliases": [
+        "relics:amphibian_boot"
+      ],
+      "summary": "relics:amphibian_boot：可在 【T2-T3】奇物饰品交易所(购买: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "relics:aqua_walker",
+      "name": "relics:aqua_walker",
+      "aliases": [
+        "relics:aqua_walker"
+      ],
+      "summary": "relics:aqua_walker：可在 【T2-T3】奇物饰品交易所(购买: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "relics:horse_flute",
+      "name": "relics:horse_flute",
+      "aliases": [
+        "relics:horse_flute"
+      ],
+      "summary": "relics:horse_flute：可在 【T2-T3】奇物饰品交易所(购买: 8 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "relics:ice_breaker",
+      "name": "relics:ice_breaker",
+      "aliases": [
+        "relics:ice_breaker"
+      ],
+      "summary": "relics:ice_breaker：可在 【T2-T3】奇物饰品交易所(购买: 5 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "relics:ice_skates",
+      "name": "relics:ice_skates",
+      "aliases": [
+        "relics:ice_skates"
+      ],
+      "summary": "relics:ice_skates：可在 【T2-T3】奇物饰品交易所(购买: 8 铁币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "relics:roller_skates",
+      "name": "relics:roller_skates",
+      "aliases": [
+        "relics:roller_skates"
+      ],
+      "summary": "relics:roller_skates：可在 【T2-T3】奇物饰品交易所(购买: 1 绿宝石币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "sentrymechanicalarm:sentry_mechanical_arm",
+      "name": "sentrymechanicalarm:sentry_mechanical_arm",
+      "aliases": [
+        "sentrymechanicalarm:sentry_mechanical_arm"
+      ],
+      "summary": "sentrymechanicalarm:sentry_mechanical_arm：可在 【T2】城防与军需补给站(购买: 3 绿宝石币 + 3 金币)。 哨戒动力臂 — 接入应力即可装配 TaCZ 枪械自动索敌射击！ 【部署要点】需由机械动力应力驱动，并配合传动带/漏斗持续补给弹药或弹药盒。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:altered_spleen",
+      "name": "spore:altered_spleen",
+      "aliases": [
+        "spore:altered_spleen"
+      ],
+      "summary": "spore:altered_spleen：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:alveolic_sack",
+      "name": "spore:alveolic_sack",
+      "aliases": [
+        "spore:alveolic_sack"
+      ],
+      "summary": "spore:alveolic_sack：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:armor_fragment",
+      "name": "spore:armor_fragment",
+      "aliases": [
+        "spore:armor_fragment"
+      ],
+      "summary": "spore:armor_fragment：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:biomass",
+      "name": "spore:biomass",
+      "aliases": [
+        "spore:biomass"
+      ],
+      "summary": "spore:biomass：可在 【T2-T3】生化战地医疗站(购买: 2 金币)；回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:cerebrum",
+      "name": "spore:cerebrum",
+      "aliases": [
+        "spore:cerebrum"
+      ],
+      "summary": "spore:cerebrum：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:circuit_board",
+      "name": "spore:circuit_board",
+      "aliases": [
+        "spore:circuit_board"
+      ],
+      "summary": "spore:circuit_board：可在 【T2-T3】生化战地医疗站(购买: 3 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:claw_fragment",
+      "name": "spore:claw_fragment",
+      "aliases": [
+        "spore:claw_fragment"
+      ],
+      "summary": "spore:claw_fragment：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:corrosive_sack",
+      "name": "spore:corrosive_sack",
+      "aliases": [
+        "spore:corrosive_sack"
+      ],
+      "summary": "spore:corrosive_sack：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:decayed_torso",
+      "name": "spore:decayed_torso",
+      "aliases": [
+        "spore:decayed_torso"
+      ],
+      "summary": "spore:decayed_torso：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:fang",
+      "name": "spore:fang",
+      "aliases": [
+        "spore:fang"
+      ],
+      "summary": "spore:fang：可在 回收商店(spore)(回收: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:frozen_decayed_biomass",
+      "name": "spore:frozen_decayed_biomass",
+      "aliases": [
+        "spore:frozen_decayed_biomass"
+      ],
+      "summary": "spore:frozen_decayed_biomass：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:gas_mask",
+      "name": "spore:gas_mask",
+      "aliases": [
+        "spore:gas_mask"
+      ],
+      "summary": "spore:gas_mask：可在 【T1】幸存者救助站(购买: 2 金币)。 防毒面具 — 阻隔孢子怪物与菌毯散发的感染效果。 【防护范围】免疫怪物攻击与菌染方块带来的孢子气体/菌丝感染，但不阻挡药水来源。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:innards",
+      "name": "spore:innards",
+      "aliases": [
+        "spore:innards"
+      ],
+      "summary": "spore:innards：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:mutated_fiber",
+      "name": "spore:mutated_fiber",
+      "aliases": [
+        "spore:mutated_fiber"
+      ],
+      "summary": "spore:mutated_fiber：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:mutated_heart",
+      "name": "spore:mutated_heart",
+      "aliases": [
+        "spore:mutated_heart"
+      ],
+      "summary": "spore:mutated_heart：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:organoid_membrane",
+      "name": "spore:organoid_membrane",
+      "aliases": [
+        "spore:organoid_membrane"
+      ],
+      "summary": "spore:organoid_membrane：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:shield_fragment",
+      "name": "spore:shield_fragment",
+      "aliases": [
+        "spore:shield_fragment"
+      ],
+      "summary": "spore:shield_fragment：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:sickle_fragment",
+      "name": "spore:sickle_fragment",
+      "aliases": [
+        "spore:sickle_fragment"
+      ],
+      "summary": "spore:sickle_fragment：可在 回收商店(spore)(回收: 2 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:skull_soup",
+      "name": "spore:skull_soup",
+      "aliases": [
+        "spore:skull_soup"
+      ],
+      "summary": "spore:skull_soup：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:spike",
+      "name": "spore:spike",
+      "aliases": [
+        "spore:spike"
+      ],
+      "summary": "spore:spike：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:tendons",
+      "name": "spore:tendons",
+      "aliases": [
+        "spore:tendons"
+      ],
+      "summary": "spore:tendons：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:tumor",
+      "name": "spore:tumor",
+      "aliases": [
+        "spore:tumor"
+      ],
+      "summary": "spore:tumor：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore:wing_membrane",
+      "name": "spore:wing_membrane",
+      "aliases": [
+        "spore:wing_membrane"
+      ],
+      "summary": "spore:wing_membrane：可在 回收商店(spore)(回收: 1 金币)。"
+    },
+    {
+      "kind": "shop_item",
+      "id": "spore_addon:primevalreagent",
+      "name": "spore_addon:primevalreagent",
+      "aliases": [
+        "spore_addon:primevalreagent"
+      ],
+      "summary": "spore_addon:primevalreagent：可在 回收商店(spore)(回收: 1 绿宝石币)。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:boss/astral_relic_trial",
+      "name": "传送门试炼：astral_relic_trial",
+      "aliases": [
+        "fibgateway:boss/astral_relic_trial",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:boss/astral_relic_trial`：规模 large，共 2 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:boss/ender_keeper_trial",
+      "name": "传送门试炼：ender_keeper_trial",
+      "aliases": [
+        "fibgateway:boss/ender_keeper_trial",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:boss/ender_keeper_trial`：规模 large，共 2 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:collective/blazing_land",
+      "name": "传送门试炼：blazing_land",
+      "aliases": [
+        "fibgateway:collective/blazing_land",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:collective/blazing_land`：规模 large，共 1 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:collective/explosion_carnival",
+      "name": "传送门试炼：explosion_carnival",
+      "aliases": [
+        "fibgateway:collective/explosion_carnival",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:collective/explosion_carnival`：规模 large，共 6 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:collective/main_world_carnival",
+      "name": "传送门试炼：main_world_carnival",
+      "aliases": [
+        "fibgateway:collective/main_world_carnival",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:collective/main_world_carnival`：规模 large，共 1 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:collective/skeleton_party",
+      "name": "传送门试炼：skeleton_party",
+      "aliases": [
+        "fibgateway:collective/skeleton_party",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:collective/skeleton_party`：规模 large，共 6 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:collective/spider_party",
+      "name": "传送门试炼：spider_party",
+      "aliases": [
+        "fibgateway:collective/spider_party",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:collective/spider_party`：规模 large，共 6 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:endless/ancient_guardians",
+      "name": "传送门试炼：ancient_guardians",
+      "aliases": [
+        "fibgateway:endless/ancient_guardians",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:endless/ancient_guardians`：规模 medium，共 0 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:endless/dormitory_supervisor",
+      "name": "传送门试炼：dormitory_supervisor",
+      "aliases": [
+        "fibgateway:endless/dormitory_supervisor",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:endless/dormitory_supervisor`：规模 large，共 0 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:endless/fireball_storm",
+      "name": "传送门试炼：fireball_storm",
+      "aliases": [
+        "fibgateway:endless/fireball_storm",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:endless/fireball_storm`：规模 large，共 0 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:endless/shadow_shell_party",
+      "name": "传送门试炼：shadow_shell_party",
+      "aliases": [
+        "fibgateway:endless/shadow_shell_party",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:endless/shadow_shell_party`：规模 large，共 0 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:endless/zombie_party",
+      "name": "传送门试炼：zombie_party",
+      "aliases": [
+        "fibgateway:endless/zombie_party",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:endless/zombie_party`：规模 large，共 0 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:relic/abyss_collapse",
+      "name": "传送门试炼：abyss_collapse",
+      "aliases": [
+        "fibgateway:relic/abyss_collapse",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:relic/abyss_collapse`：规模 large，共 2 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:relic/astral_ascension",
+      "name": "传送门试炼：astral_ascension",
+      "aliases": [
+        "fibgateway:relic/astral_ascension",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:relic/astral_ascension`：规模 large，共 2 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:relic/flesh_arena",
+      "name": "传送门试炼：flesh_arena",
+      "aliases": [
+        "fibgateway:relic/flesh_arena",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:relic/flesh_arena`：规模 large，共 2 波。"
+    },
+    {
+      "kind": "gateway",
+      "id": "fibgateway:relic/tyrant_colosseum",
+      "name": "传送门试炼：tyrant_colosseum",
+      "aliases": [
+        "fibgateway:relic/tyrant_colosseum",
+        "传送门",
+        "试炼"
+      ],
+      "summary": "试炼门扉 `fibgateway:relic/tyrant_colosseum`：规模 large，共 2 波。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:00FE3FAF138A7E5A",
+      "name": "任务章节：筹备一 · 菌染祭坛搭建",
+      "aliases": [
+        "筹备一 · 菌染祭坛搭建",
+        "任务书"
+      ],
+      "summary": "任务章节「筹备一 · 菌染祭坛搭建」包含约 19 个节点，涵盖：筹备二 · 变异注射器与不死药水、炼制 · 菌染静脉注射试剂、激活个人维度：该隐、已饮下试剂 · 步入一阶、个人定义 · 一阶该隐、二阶 · 生物质循环。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:05201497D7077C91",
+      "name": "任务章节：灵魂初醒 · 黑暗祭坛",
+      "aliases": [
+        "灵魂初醒 · 黑暗祭坛",
+        "任务书"
+      ],
+      "summary": "任务章节「灵魂初醒 · 黑暗祭坛」包含约 21 个节点，涵盖：初等灵魂知识、进阶灵魂知识、生命精华与咒法催化、神经入侵 · 越界桥梁、激活个人维度：禁忌学者、个人定义 · 禁忌学者。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:0711EE96038FBD44",
+      "name": "任务章节：切换为老手自由模式",
+      "aliases": [
+        "切换为老手自由模式",
+        "任务书"
+      ],
+      "summary": "任务章节「切换为老手自由模式」包含约 15 个节点，涵盖：切换：老手自由模式、切回新手线性模式、切换：新手线性模式、清理掉落物、杀死自己、点击以完成任务。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:08CC8D87DF10CB55",
+      "name": "任务章节：检测:我是老手",
+      "aliases": [
+        "检测:我是老手",
+        "任务书"
+      ],
+      "summary": "任务章节「检测:我是老手」包含约 2 个节点，涵盖：提醒、检测。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:10769A603E6964C4",
+      "name": "任务章节：工业起手 · 安山合金",
+      "aliases": [
+        "工业起手 · 安山合金",
+        "任务书"
+      ],
+      "summary": "任务章节「工业起手 · 安山合金」包含约 19 个节点，涵盖：样本解析 · 科学家实验台、批量化工 · 动力搅拌与压片、高温供热 · 烈焰人燃烧室、精密工业 · 精密构件、重工组装 · 动力合成器、激活个人维度：学者。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:361836724D75D31C",
+      "name": "任务章节：废土立基 · 双工作站落成",
+      "aliases": [
+        "废土立基 · 双工作站落成",
+        "任务书"
+      ],
+      "summary": "任务章节「废土立基 · 双工作站落成」包含约 15 个节点，涵盖：基地电网 · 太阳能供能、低温预备 · 冷却单元、战略防线 · CDU 低温装置、废土电台 · 前哨通讯信标、文礼结界 · 文明安全区、激活个人维度：构筑者。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:378966E0F18A5EE2",
+      "name": "任务章节：点击勾选以开启荒野篇章",
+      "aliases": [
+        "点击勾选以开启荒野篇章",
+        "任务书"
+      ],
+      "summary": "任务章节「点击勾选以开启荒野篇章」包含约 45 个节点，涵盖：荒野启程、选择开局职业、职业选择、自选空降位点、了解传送规则并领取空降、传送与空降。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:3906CDC67457305C",
+      "name": "任务章节：废土起手 · 硝石与火药",
+      "aliases": [
+        "废土起手 · 硝石与火药",
+        "任务书"
+      ],
+      "summary": "任务章节「废土起手 · 硝石与火药」包含约 23 个节点，涵盖：军工流水线 · 压制火药、战术破点 · C4 炸药、护甲晋升 · T2 装备模组、激活个人维度：佣兵、点亮佣兵身份、个人定义 · 佣兵。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:39B089F5A9D4C6F4",
+      "name": "任务章节：点击勾选以开启旅程",
+      "aliases": [
+        "点击勾选以开启旅程",
+        "任务书"
+      ],
+      "summary": "任务章节「点击勾选以开启旅程」包含约 15 个节点，涵盖：欢迎，受难者、了解核心按键与轮盘、操作与轮盘速通、在大厅木桶中取得任意枪械、旋阀进门 · 搜刮大厅、查看大厅机械动力工作站。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:4",
+      "name": "任务章节：查阅档案",
+      "aliases": [
+        "查阅档案",
+        "任务书"
+      ],
+      "summary": "任务章节「查阅档案」包含约 102 个节点，涵盖：废土威胁总纲 · 克制铁律、击杀记录：寄染人类、寄染人类、击杀记录：寄染尸壳、寄染尸壳、击杀记录：寄染溺尸。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:4F1B000000000001",
+      "name": "任务章节：踏入废土纪年",
+      "aliases": [
+        "踏入废土纪年",
+        "任务书"
+      ],
+      "summary": "任务章节「踏入废土纪年」包含约 18 个节点，涵盖：第一幕 · 死城余烬、据点雏形 · 工程师工作台、第十日正午 · 主脑苏醒、初触仪轨 · 识文解字、第二幕 · 铸造冰封之钥、极寒活城 · 防寒与 T1 整备。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:4F1B000800000001",
+      "name": "任务章节：查阅 / 确认",
+      "aliases": [
+        "查阅 / 确认",
+        "任务书"
+      ],
+      "summary": "任务章节「查阅 / 确认」包含约 50 个节点，涵盖：research · 识文解字祭坛、查阅 / 确认、basic · 基础仪式祭坛、查阅 / 确认、infect · 菌染仪式祭坛、查阅 / 确认。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:4F1B000900000001",
+      "name": "任务章节：查阅 / 确认",
+      "aliases": [
+        "查阅 / 确认",
+        "任务书"
+      ],
+      "summary": "任务章节「查阅 / 确认」包含约 24 个节点，涵盖：你的实时六维档案、查阅 / 确认、两大去处与唯一硬约束、查阅 / 确认、学者（科学）、查阅 / 确认。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:4F1B000A00000001",
+      "name": "任务章节：查阅 / 确认",
+      "aliases": [
+        "查阅 / 确认",
+        "任务书"
+      ],
+      "summary": "任务章节「查阅 / 确认」包含约 20 个节点，涵盖：维度一 · 断电死城（主世界）、查阅 / 确认、维度二 · 极寒活城、查阅 / 确认、维度三 · 远古炼狱（下界）、查阅 / 确认。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:4F1B000B00000001",
+      "name": "任务章节：查阅 / 确认",
+      "aliases": [
+        "查阅 / 确认",
+        "任务书"
+      ],
+      "summary": "任务章节「查阅 / 确认」包含约 16 个节点，涵盖：三维饮食（Diet）与风味烹饪、查阅 / 确认、LSO 躯体健康、体温与 12 处接口、查阅 / 确认、文礼（Civillis）与人类行商生态、查阅 / 确认。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:4F1B000C00000001",
+      "name": "任务章节：查阅获取体系总览",
+      "aliases": [
+        "查阅获取体系总览",
+        "任务书"
+      ],
+      "summary": "任务章节「查阅获取体系总览」包含约 14 个节点，涵盖：总览 · 奇物饰品重塑指南、查阅商店池、商店池 · 26 件常驻奇物、查阅仪式与献祭机制、仪式池 · 66 件主题配方、查阅联动与避坑指南。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:52A27E23FEBA1075",
+      "name": "任务章节：废土筹码 · 货币入门",
+      "aliases": [
+        "废土筹码 · 货币入门",
+        "任务书"
+      ],
+      "summary": "任务章节「废土筹码 · 货币入门」包含约 17 个节点，涵盖：贸易终端 · 接入自动商路、跨维商路 · 极寒活城、文明扩张 · 聚居地挂牌、激活个人维度：经营者、点亮经营者身份、个人定义 · 经营者。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:5A06DC64E0462EC2",
+      "name": "任务章节：查阅 / 确认",
+      "aliases": [
+        "查阅 / 确认",
+        "任务书"
+      ],
+      "summary": "任务章节「查阅 / 确认」包含约 16 个节点，涵盖：T0–T1 · 现代轻武装与战术近战、查阅 / 确认、T2 · 锻造之艺与技巧饰品、查阅 / 确认、T3 · 回响模组与大师锻造套装、查阅 / 确认。"
+    },
+    {
+      "kind": "quest_chapter",
+      "id": "quest:7B10FA5ADA4F24F4",
+      "name": "任务章节：已点亮：学者",
+      "aliases": [
+        "已点亮：学者",
+        "任务书"
+      ],
+      "summary": "任务章节「已点亮：学者」包含约 22 个节点，涵盖：已点亮：佣兵、已点亮：构筑者、文明火种守护者、已点亮：禁忌学者、已点亮：该隐、深渊回响者。"
+    }
+  ]
+}

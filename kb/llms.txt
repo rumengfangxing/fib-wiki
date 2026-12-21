@@ -1,0 +1,11 @@
+# Fungal Infection : Blasphemy (FIB) Modpack Knowledge Index
+
+> Machine-readable static index for cloud LLMs and local MCP servers.
+> Entries indexed: 214
+
+## Cloud Endpoints (GitHub Raw / Pages)
+- Player Catalog (JSON): https://raw.githubusercontent.com/rumengfangxing/fib-wiki/main/kb/player/catalog.json
+- Dev Audit Report (MD): https://raw.githubusercontent.com/rumengfangxing/fib-wiki/main/kb/dev/audit_report.md
+- Scrolls Reference (MD): https://raw.githubusercontent.com/rumengfangxing/fib-wiki/main/docs/reference/scrolls.md
+- Shops Reference (MD): https://raw.githubusercontent.com/rumengfangxing/fib-wiki/main/docs/reference/shops.md
+- Gateways Reference (MD): https://raw.githubusercontent.com/rumengfangxing/fib-wiki/main/docs/reference/gateways.md
