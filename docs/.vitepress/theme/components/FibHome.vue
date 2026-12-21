@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { withBase } from 'vitepress'
 import catalogData from '../../../../kb/player/catalog.json'
 import CodexExplorer from './CodexExplorer.vue'
+import SporeFieldCanvas from './SporeFieldCanvas.vue'
 
 interface CatalogEntry {
   kind: string
@@ -15,193 +16,148 @@ const entries: CatalogEntry[] = Array.isArray((catalogData as any).entries)
 const stats = computed(() => {
   const count = (kind: string) => entries.filter((e) => e.kind === kind).length
   return [
-    { value: 271, label: '收录模组', unit: '个' },
-    { value: 21, label: '系统百科', unit: '篇' },
-    { value: count('shop_item'), label: '商铺与黑市', unit: '项' },
-    { value: count('scroll') + count('gateway'), label: '古卷与门扉', unit: '条' }
+    { value: '271', label: 'MODS', desc: '收录模组' },
+    { value: '21', label: 'GUIDES', desc: '系统百科' },
+    { value: String(count('shop_item')), label: 'MARKET', desc: '商铺条目' },
+    { value: String(count('scroll') + count('gateway')), label: 'ARCHIVE', desc: '古卷与门扉' }
   ]
 })
 
 const journeys = [
   {
     num: '01',
+    code: 'OVERVIEW',
     title: '初识《菌染亵渎》',
-    subtitle: 'ABOUT THIS MODPACK',
-    desc: '没玩过？30 秒看懂这包到底好玩在哪：暗黑废都生存、孢子生态演化、自研身体改造与处决演出。',
-    link: '/guides/intro',
-    accent: 'crimson',
-    icon: 'eye'
+    desc: '没玩过？30 秒看懂核心体验：断电废都、孢子演化压迫、自研身体改造与处决机制。',
+    link: '/guides/intro'
   },
   {
     num: '02',
+    code: 'SURVIVAL',
     title: '入坑与前十日求生',
-    subtitle: 'INSTALL & FIRST 10 DAYS',
-    desc: '版本配置、光影优化、联机须知，以及从起始安全屋逃生到熬过第 10 天心智苏醒的完整节奏。',
-    link: '/guides/first-10-days',
-    accent: 'gold',
-    icon: 'flame'
+    desc: '运行配置、内置光影与联机须知，以及逃离起始安全屋、熬过第 10 天心智苏醒的节奏。',
+    link: '/guides/first-10-days'
   },
   {
     num: '03',
+    code: 'ENCYCLOPEDIA',
     title: '全站七大专题百科',
-    subtitle: 'FULL ENCYCLOPEDIA',
-    desc: '按系统细化收录全部自研与主流模组：生理改造、孢子强敌、枪械处决、机械血肉、诡厄饰品与城镇同伴。',
-    link: '/guides/',
-    accent: 'amber',
-    icon: 'book'
+    desc: '按系统细化收录全部自研与主流模组：生理改造、孢子强敌、枪械处决、工业血肉、诡厄与城镇。',
+    link: '/guides/'
   },
   {
     num: '04',
+    code: 'DIAGNOSTICS',
     title: '高频避坑与 FAQ',
-    subtitle: 'TROUBLESHOOTING & FAQ',
-    desc: '汇总玩家最常卡关的问题：仪式为什么失败、探险家指南针怎么搜结构、黑市与门扉在哪找。',
-    link: '/guides/progression-faq',
-    accent: 'violet',
-    icon: 'shield'
+    desc: '汇总玩家最常卡关的问题：仪式失败排查、探险家指南针 81 座双语结构名与存储防卡指南。',
+    link: '/guides/progression-faq'
   }
 ]
+
+function handleCardMove(e: MouseEvent) {
+  const el = e.currentTarget as HTMLElement
+  const rect = el.getBoundingClientRect()
+  el.style.setProperty('--mx', `${e.clientX - rect.left}px`)
+  el.style.setProperty('--my', `${e.clientY - rect.top}px`)
+}
 </script>
 
 <template>
-  <div class="fib-home">
-    <!-- Cinematic Full-Bleed Hero Stage -->
+  <div class="fib-min-home">
+    <!-- Minimalist Tactical Hero with Real-Time Procedural Canvas -->
     <section class="hero-stage">
-      <div
-        class="hero-backdrop"
-        :style="{ backgroundImage: `url(${withBase('/hero-art.jpg')})` }"
-      ></div>
-      <div class="hero-vignette"></div>
-
-      <!-- Subtle Drifting Spore Embers -->
-      <div class="spore-layer" aria-hidden="true">
-        <span class="spore s1"></span>
-        <span class="spore s2"></span>
-        <span class="spore s3"></span>
-        <span class="spore s4"></span>
-        <span class="spore s5"></span>
-        <span class="spore s6"></span>
-      </div>
+      <SporeFieldCanvas />
+      <div class="hero-radial-fade" aria-hidden="true"></div>
 
       <div class="hero-inner">
-        <div class="hero-eyebrow">
-          <span class="eyebrow-dot"></span>
-          <span>MINECRAFT 1.20.1 · FORGE 47.4 · 官方玩家百科</span>
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>ONLINE // MC 1.20.1 · FORGE 47.4</span>
         </div>
 
         <h1 class="hero-title">菌染亵渎</h1>
-        <p class="hero-en">FUNGAL INFECTION : BLASPHEMY</p>
+        <p class="hero-subtitle">FUNGAL INFECTION : BLASPHEMY</p>
 
-        <p class="hero-lead">
-          断电废都、赤色菌丝、枪火机械与禁忌仪式的暗黑硬核生存整合包。<br />
-          无论你是初次听说的新人，还是正在攻坚终局的老玩家，这里都有完整实测百科与实时图鉴。
+        <p class="hero-desc">
+          暗黑硬核生存、孢子生态演化、枪火机械与禁忌仪式的官方百科与实时图鉴库。<br />
+          无冗余黑话，覆盖全部 271 个模组与自研系统。
         </p>
 
         <div class="hero-actions">
-          <a :href="withBase('/guides/intro')" class="btn-primary">
+          <a :href="withBase('/guides/intro')" class="btn-solid">
             <span>新人 30 秒初识</span>
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="15" height="15">
               <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </a>
-          <a :href="withBase('/guides/')" class="btn-secondary">
-            浏览七大百科
-          </a>
-          <a :href="withBase('/codex')" class="btn-ghost">
-            实时图鉴检索
-          </a>
+          <a :href="withBase('/guides/')" class="btn-outline">浏览七大百科</a>
+          <a :href="withBase('/codex')" class="btn-ghost">图鉴检索台</a>
         </div>
 
-        <!-- Live Reliquary Telemetry Bar -->
-        <div class="telemetry-bar">
-          <div v-for="item in stats" :key="item.label" class="telemetry-item">
-            <div class="telemetry-val">
-              {{ item.value }}<span class="telemetry-unit">{{ item.unit }}</span>
-            </div>
-            <div class="telemetry-label">{{ item.label }}</div>
+        <!-- Razor-Sharp Hairline Telemetry Grid -->
+        <div class="telemetry-grid">
+          <div v-for="s in stats" :key="s.label" class="telemetry-cell">
+            <div class="telemetry-code">{{ s.label }}</div>
+            <div class="telemetry-num">{{ s.value }}</div>
+            <div class="telemetry-desc">{{ s.desc }}</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Four Player-Journey Entry Cards -->
-    <section class="home-section">
+    <!-- 4-Step Player Journey Bento Grid -->
+    <section class="section-block">
       <div class="section-head">
-        <span class="section-kicker">START YOUR JOURNEY</span>
-        <h2 class="section-title">从入坑到精通，按需直达</h2>
-        <p class="section-desc">告别零碎黑话，按「认识整合包 → 顺利开局 → 查全套系统 → 解决卡关」四步清晰导航。</p>
+        <span class="mono-kicker">01 // NAVIGATION</span>
+        <h2 class="section-title">按游玩阶段直达</h2>
       </div>
 
-      <div class="chapter-grid">
+      <div class="bento-grid">
         <a
-          v-for="ch in journeys"
-          :key="ch.num"
-          :href="withBase(ch.link)"
-          class="chapter-card"
-          :class="'accent-' + ch.accent"
+          v-for="item in journeys"
+          :key="item.num"
+          :href="withBase(item.link)"
+          class="bento-card"
+          @mousemove="handleCardMove"
         >
-          <div class="chapter-top">
-            <span class="chapter-roman">{{ ch.num }}</span>
-            <div class="chapter-icon-box">
-              <svg v-if="ch.icon === 'eye'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z" />
-                <circle cx="12" cy="12" r="2.8" />
-              </svg>
-              <svg v-else-if="ch.icon === 'flame'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M12 3c.5 4-3 6-3 10a5 5 0 0 0 10 0c0-3.5-2.5-6-3.5-8-.5 2-1.5 3-2.5 3.5.5-2 0-4-1-5.5Z" stroke-linejoin="round" />
-              </svg>
-              <svg v-else-if="ch.icon === 'book'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" />
-                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-              </svg>
-              <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" stroke-linejoin="round" />
-                <path d="M9.5 12l1.8 1.8 3.6-3.8" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </div>
+          <div class="bento-top">
+            <span class="bento-num">{{ item.num }}</span>
+            <span class="bento-code">{{ item.code }}</span>
           </div>
-
-          <div class="chapter-sub">{{ ch.subtitle }}</div>
-          <h3 class="chapter-title">{{ ch.title }}</h3>
-          <p class="chapter-desc">{{ ch.desc }}</p>
-
-          <div class="chapter-foot">
-            <span>立即查看</span>
-            <span class="chapter-arrow">→</span>
+          <h3 class="bento-title">{{ item.title }}</h3>
+          <p class="bento-desc">{{ item.desc }}</p>
+          <div class="bento-foot">
+            <span>进入章节</span>
+            <span class="bento-arrow">→</span>
           </div>
         </a>
       </div>
     </section>
 
-    <!-- Embedded Live Codex Workbench -->
-    <section class="home-section codex-preview-section">
+    <!-- Live Interactive Codex -->
+    <section class="section-block section-codex">
       <div class="section-head">
-        <span class="section-kicker">LIVE ARCHIVE</span>
-        <h2 class="section-title">即时图鉴检索台</h2>
-        <p class="section-desc">
-          所有古卷前置、常驻黑市售价、自定义祭坛与试炼门扉直接同步自整合包最新仓库，输入关键词即可秒查。
-        </p>
+        <span class="mono-kicker">02 // LIVE CODEX</span>
+        <h2 class="section-title">实时图鉴检索台</h2>
       </div>
 
       <CodexExplorer :compact="true" />
 
-      <div class="codex-full-link">
-        <a :href="withBase('/codex')" class="btn-secondary">进入完整图鉴检索页 →</a>
+      <div class="section-more">
+        <a :href="withBase('/codex')" class="btn-outline">打开完整图鉴页 →</a>
       </div>
     </section>
 
-    <!-- Quiet Atmospheric Footer -->
-    <footer class="fib-footer">
+    <!-- Minimal Footer -->
+    <footer class="min-footer">
       <div class="footer-inner">
-        <div class="footer-brand">
-          <span class="footer-title">菌染亵渎 · Fungal Infection : Blasphemy</span>
-          <span class="footer-note">整合包玩家百科与实时图鉴库 · 同步自官方仓库</span>
-        </div>
+        <span class="footer-copy">FIB // Fungal Infection : Blasphemy Official Wiki</span>
         <div class="footer-links">
-          <a :href="withBase('/guides/')">七大百科</a>
-          <a :href="withBase('/reference/scrolls')">古卷列表</a>
-          <a :href="withBase('/reference/shops')">商店明细</a>
-          <a :href="withBase('/reference/gateways')">门扉清单</a>
-          <a :href="withBase('/llms.txt')" target="_blank" rel="noopener">Bot / LLMs 索引</a>
+          <a :href="withBase('/guides/')">百科目录</a>
+          <a :href="withBase('/reference/scrolls')">古卷档案</a>
+          <a :href="withBase('/reference/shops')">黑市商铺</a>
+          <a :href="withBase('/reference/gateways')">试炼门扉</a>
+          <a :href="withBase('/llms.txt')" target="_blank" rel="noopener">LLMs / Bot 索引</a>
         </div>
       </div>
     </footer>
@@ -209,79 +165,38 @@ const journeys = [
 </template>
 
 <style scoped>
-.fib-home {
+.fib-min-home {
   position: relative;
-  color: #ece5da;
+  background: #09090b;
+  color: #fafafa;
   overflow-x: clip;
 }
 
+/* Hero */
 .hero-stage {
   position: relative;
-  min-height: 82vh;
+  min-height: 76vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 96px 24px 72px;
+  padding: 96px 24px 68px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
   overflow: hidden;
-  border-bottom: 1px solid rgba(207, 168, 107, 0.16);
 }
 
-.hero-backdrop {
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center 32%;
-  filter: saturate(1.08) contrast(1.06) brightness(0.62);
-  transform: scale(1.03);
-}
-
-.hero-vignette {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse 65% 58% at 50% 42%, rgba(16, 10, 14, 0.25) 0%, rgba(8, 7, 10, 0.88) 80%),
-    linear-gradient(180deg, rgba(8, 7, 10, 0.62) 0%, rgba(8, 7, 10, 0.18) 38%, rgba(8, 7, 10, 0.96) 100%);
-}
-
-.spore-layer {
+.hero-radial-fade {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  overflow: hidden;
-}
-
-.spore {
-  position: absolute;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: radial-gradient(circle, #ff7a84 0%, rgba(200, 55, 69, 0) 75%);
-  opacity: 0;
-  animation: sporeFloat 11s infinite ease-in-out;
-}
-
-.s1 { left: 14%; top: 72%; animation-delay: 0s; width: 5px; height: 5px; }
-.s2 { left: 28%; top: 58%; animation-delay: 2.2s; background: radial-gradient(circle, #ebd09e 0%, rgba(207, 168, 107, 0) 75%); }
-.s3 { left: 46%; top: 80%; animation-delay: 4.1s; width: 6px; height: 6px; }
-.s4 { left: 66%; top: 64%; animation-delay: 1.5s; }
-.s5 { left: 78%; top: 75%; animation-delay: 5.4s; background: radial-gradient(circle, #ebd09e 0%, rgba(207, 168, 107, 0) 75%); }
-.s6 { left: 88%; top: 52%; animation-delay: 3.3s; width: 5px; height: 5px; }
-
-@keyframes sporeFloat {
-  0% { transform: translateY(20px) translateX(0) scale(0.7); opacity: 0; }
-  25% { opacity: 0.75; }
-  75% { opacity: 0.45; }
-  100% { transform: translateY(-140px) translateX(22px) scale(1.25); opacity: 0; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .spore { animation: none; display: none; }
+  background:
+    radial-gradient(ellipse 62% 52% at 50% 42%, transparent 0%, rgba(9, 9, 11, 0.72) 72%, #09090b 100%),
+    radial-gradient(ellipse 40% 30% at 50% 0%, rgba(225, 29, 72, 0.09), transparent 70%);
 }
 
 .hero-inner {
   position: relative;
   z-index: 2;
-  max-width: 860px;
+  max-width: 820px;
   width: 100%;
   text-align: center;
   display: flex;
@@ -289,374 +204,346 @@ const journeys = [
   align-items: center;
 }
 
-.hero-eyebrow {
+.status-pill {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  padding: 6px 16px;
+  gap: 8px;
+  padding: 5px 13px;
   border-radius: 999px;
-  border: 1px solid rgba(207, 168, 107, 0.34);
-  background: rgba(12, 9, 15, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(14, 14, 17, 0.82);
   backdrop-filter: blur(8px);
-  font-family: 'Cinzel', 'Noto Sans SC', serif;
-  font-size: 0.76rem;
-  letter-spacing: 0.16em;
-  color: #ebd09e;
-  margin-bottom: 22px;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #a1a1aa;
+  margin-bottom: 24px;
 }
 
-.eyebrow-dot {
-  width: 7px;
-  height: 7px;
+.pulse-dot {
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
-  background: #e85d68;
-  box-shadow: 0 0 10px #e85d68;
+  background: #f43f5e;
+  box-shadow: 0 0 8px rgba(244, 63, 94, 0.85);
+  animation: pulseDot 2.4s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.85); }
 }
 
 .hero-title {
   margin: 0;
-  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: clamp(3rem, 7vw, 4.9rem);
-  font-weight: 900;
-  letter-spacing: 0.14em;
-  line-height: 1.12;
-  background: linear-gradient(180deg, #fff6e5 0%, #e5c285 52%, #c9515c 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 8px 28px rgba(0, 0, 0, 0.7));
+  font-size: clamp(2.8rem, 6.5vw, 4.4rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: #fafafa;
 }
 
-.hero-en {
-  margin: 10px 0 0;
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: clamp(0.85rem, 1.8vw, 1.1rem);
-  letter-spacing: 0.34em;
-  color: rgba(235, 208, 158, 0.78);
-  text-transform: uppercase;
+.hero-subtitle {
+  margin: 12px 0 0;
+  font-family: var(--vp-font-family-mono);
+  font-size: clamp(0.76rem, 1.4vw, 0.9rem);
+  letter-spacing: 0.28em;
+  color: #71717a;
 }
 
-.hero-lead {
-  margin: 24px 0 0;
-  max-width: 640px;
-  font-size: 1.02rem;
-  line-height: 1.85;
-  color: #d6cabd;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
+.hero-desc {
+  margin: 22px 0 0;
+  max-width: 560px;
+  font-size: 0.98rem;
+  line-height: 1.78;
+  color: #a1a1aa;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 14px;
-  margin-top: 34px;
+  gap: 10px;
+  margin-top: 32px;
 }
 
-.btn-primary {
+.btn-solid {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 28px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #b82d3b 0%, #8f1d2a 100%);
-  border: 1px solid rgba(235, 208, 158, 0.48);
-  color: #fff5e6 !important;
+  padding: 10px 22px;
+  border-radius: 8px;
+  background: #fafafa;
+  color: #09090b !important;
+  font-size: 0.9rem;
   font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 0.04em;
   text-decoration: none !important;
-  box-shadow: 0 8px 28px rgba(184, 45, 59, 0.42), inset 0 1px 0 rgba(255, 232, 198, 0.25);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.16s ease, background-color 0.16s ease;
 }
 
-.btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 34px rgba(200, 55, 69, 0.55), inset 0 1px 0 rgba(255, 232, 198, 0.35);
+.btn-solid:hover {
+  background: #e4e4e7;
+  transform: translateY(-1px);
 }
 
-.btn-secondary {
+.btn-outline {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 26px;
-  border-radius: 999px;
-  background: rgba(16, 12, 20, 0.78);
-  border: 1px solid rgba(207, 168, 107, 0.42);
-  color: #ebd09e !important;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(14, 14, 17, 0.8);
+  color: #e4e4e7 !important;
+  font-size: 0.9rem;
   font-weight: 500;
-  font-size: 0.95rem;
-  letter-spacing: 0.04em;
   text-decoration: none !important;
-  backdrop-filter: blur(8px);
-  transition: all 0.2s ease;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
 }
 
-.btn-secondary:hover {
-  background: rgba(207, 168, 107, 0.14);
-  border-color: #ebd09e;
-  transform: translateY(-2px);
+.btn-outline:hover {
+  border-color: rgba(255, 255, 255, 0.32);
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .btn-ghost {
   display: inline-flex;
   align-items: center;
-  padding: 12px 22px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(8, 7, 10, 0.45);
-  color: #cfc3b6 !important;
-  font-size: 0.92rem;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: #a1a1aa !important;
+  font-size: 0.88rem;
   text-decoration: none !important;
-  transition: all 0.2s ease;
+  transition: color 0.16s ease;
 }
 
 .btn-ghost:hover {
-  border-color: rgba(207, 168, 107, 0.4);
-  color: #f4e6ce !important;
+  color: #fafafa !important;
 }
 
-.telemetry-bar {
-  margin-top: 48px;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+/* Telemetry Hairline Grid */
+.telemetry-grid {
+  margin-top: 52px;
   width: 100%;
   max-width: 720px;
-  border-radius: 16px;
-  background: rgba(12, 9, 16, 0.76);
-  border: 1px solid rgba(207, 168, 107, 0.24);
-  backdrop-filter: blur(12px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.48);
 }
 
-.telemetry-item {
-  padding: 18px 14px;
+.telemetry-cell {
+  background: rgba(12, 12, 15, 0.9);
+  padding: 16px 12px;
   text-align: center;
-  position: relative;
 }
 
-.telemetry-item:not(:last-child)::after {
-  content: '';
-  position: absolute;
-  right: 0;
-  top: 22%;
-  bottom: 22%;
-  width: 1px;
-  background: linear-gradient(180deg, transparent, rgba(207, 168, 107, 0.28), transparent);
+.telemetry-code {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  color: #52525b;
 }
 
-.telemetry-val {
-  font-family: 'Cinzel', 'Noto Serif SC', serif;
-  font-size: 1.65rem;
-  font-weight: 700;
-  color: #f2dfb9;
-  line-height: 1.2;
-}
-
-.telemetry-unit {
-  font-size: 0.82rem;
-  font-family: 'Noto Sans SC', sans-serif;
-  color: #cfa86b;
-  margin-left: 3px;
-}
-
-.telemetry-label {
+.telemetry-num {
   margin-top: 4px;
-  font-size: 0.78rem;
-  color: #9c8f85;
-  letter-spacing: 0.04em;
+  font-family: var(--vp-font-family-mono);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #fafafa;
+}
+
+.telemetry-desc {
+  margin-top: 2px;
+  font-size: 0.76rem;
+  color: #a1a1aa;
 }
 
 @media (max-width: 640px) {
-  .telemetry-bar { grid-template-columns: repeat(2, 1fr); }
-  .telemetry-item:nth-child(2)::after { display: none; }
-  .telemetry-item:nth-child(1),
-  .telemetry-item:nth-child(2) { border-bottom: 1px solid rgba(207, 168, 107, 0.14); }
+  .telemetry-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-.home-section {
-  max-width: 1180px;
+/* Sections */
+.section-block {
+  max-width: 1140px;
   margin: 0 auto;
-  padding: 78px 24px 20px;
+  padding: 72px 24px 12px;
 }
 
 .section-head {
-  text-align: center;
-  margin-bottom: 38px;
+  margin-bottom: 24px;
 }
 
-.section-kicker {
-  display: inline-block;
-  font-family: 'Cinzel', serif;
-  font-size: 0.76rem;
-  letter-spacing: 0.28em;
-  color: #c83745;
-  margin-bottom: 8px;
+.mono-kicker {
+  display: block;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: #f43f5e;
+  margin-bottom: 6px;
 }
 
 .section-title {
   margin: 0;
-  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: clamp(1.7rem, 3.2vw, 2.25rem);
-  font-weight: 700;
-  color: #f3e6cf;
-  letter-spacing: 0.06em;
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #fafafa;
 }
 
-.section-desc {
-  margin: 10px auto 0;
-  max-width: 580px;
-  font-size: 0.95rem;
-  color: #9e9188;
-  line-height: 1.75;
-}
-
-.chapter-grid {
+/* Swiss Hairline Bento Grid */
+.bento-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 @media (max-width: 1024px) {
-  .chapter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px) {
-  .chapter-grid { grid-template-columns: 1fr; }
+  .bento-grid { grid-template-columns: 1fr; }
 }
 
-.chapter-card {
+.bento-card {
   position: relative;
   display: flex;
   flex-direction: column;
-  padding: 24px 22px 22px;
-  border-radius: 16px;
-  background: linear-gradient(165deg, rgba(23, 18, 29, 0.92), rgba(12, 9, 16, 0.96));
-  border: 1px solid rgba(207, 168, 107, 0.16);
+  padding: 24px 22px;
+  background: #0e0e11;
   text-decoration: none !important;
   overflow: hidden;
-  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+  transition: background-color 0.2s ease;
 }
 
-.chapter-card::before {
+.bento-card::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(207, 168, 107, 0.55), transparent);
-  opacity: 0.5;
-  transition: opacity 0.24s ease;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(244, 63, 94, 0.1), transparent 65%);
+  transition: opacity 0.22s ease;
 }
 
-.chapter-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(207, 168, 107, 0.45);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5), 0 0 28px rgba(200, 55, 69, 0.14);
+.bento-card:hover {
+  background: #121216;
 }
 
-.chapter-card:hover::before { opacity: 1; }
+.bento-card:hover::before {
+  opacity: 1;
+}
 
-.chapter-top {
+.bento-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
   margin-bottom: 18px;
 }
 
-.chapter-roman {
-  font-family: 'Cinzel', serif;
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: rgba(207, 168, 107, 0.52);
-  letter-spacing: 0.1em;
+.bento-num {
+  color: #f43f5e;
+  font-weight: 600;
 }
 
-.chapter-icon-box {
-  width: 40px;
-  height: 40px;
-  border-radius: 11px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(207, 168, 107, 0.08);
-  border: 1px solid rgba(207, 168, 107, 0.22);
-  color: #ebd09e;
+.bento-code {
+  color: #52525b;
 }
 
-.chapter-icon-box svg { width: 20px; height: 20px; }
-
-.accent-crimson .chapter-icon-box {
-  background: rgba(200, 55, 69, 0.14);
-  border-color: rgba(200, 55, 69, 0.36);
-  color: #f2838c;
-}
-
-.chapter-sub {
-  font-family: 'Cinzel', serif;
-  font-size: 0.68rem;
-  letter-spacing: 0.18em;
-  color: #84776e;
-  margin-bottom: 6px;
-}
-
-.chapter-title {
+.bento-title {
   margin: 0 0 10px;
-  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
-  font-size: 1.18rem;
-  font-weight: 700;
-  color: #f3e7d3;
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #fafafa;
 }
 
-.chapter-desc {
+.bento-desc {
   margin: 0;
   flex: 1;
-  font-size: 0.88rem;
-  line-height: 1.72;
-  color: #a99d92;
+  font-size: 0.86rem;
+  line-height: 1.68;
+  color: #a1a1aa;
 }
 
-.chapter-foot {
-  margin-top: 20px;
-  padding-top: 14px;
-  border-top: 1px solid rgba(207, 168, 107, 0.1);
+.bento-foot {
+  margin-top: 22px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.84rem;
-  color: #cfa86b;
-  font-weight: 500;
+  font-size: 0.82rem;
+  color: #d4d4d8;
 }
 
-.chapter-arrow { transition: transform 0.2s ease; }
-.chapter-card:hover .chapter-arrow { transform: translateX(4px); }
+.bento-arrow {
+  color: #71717a;
+  transition: transform 0.18s ease, color 0.18s ease;
+}
 
-.codex-preview-section { padding-bottom: 64px; }
-.codex-full-link { display: flex; justify-content: center; margin-top: 28px; }
+.bento-card:hover .bento-arrow {
+  transform: translateX(4px);
+  color: #f43f5e;
+}
 
-.fib-footer {
-  margin-top: 44px;
-  border-top: 1px solid rgba(207, 168, 107, 0.14);
-  background: rgba(7, 6, 9, 0.92);
+.section-codex {
+  padding-bottom: 64px;
+}
+
+.section-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+/* Minimal Footer */
+.min-footer {
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .footer-inner {
-  max-width: 1180px;
+  max-width: 1140px;
   margin: 0 auto;
-  padding: 28px 24px;
+  padding: 24px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 14px;
 }
 
-.footer-brand { display: flex; flex-direction: column; gap: 3px; }
-.footer-title { font-family: 'Noto Serif SC', serif; font-size: 0.94rem; color: #dcc295; }
-.footer-note { font-size: 0.78rem; color: #776c64; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.84rem; }
-.footer-links a { color: #9e9188; text-decoration: none; transition: color 0.18s ease; }
-.footer-links a:hover { color: #ebd09e; }
+.footer-copy {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.76rem;
+  color: #71717a;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 0.82rem;
+}
+
+.footer-links a {
+  color: #a1a1aa;
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+
+.footer-links a:hover {
+  color: #fafafa;
+}
 </style>

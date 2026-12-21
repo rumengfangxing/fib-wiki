@@ -1,83 +1,61 @@
 /* ==========================================================================
-   Fungal Infection : Blasphemy (菌染亵渎) — Dark Bio-Occult Grimoire Theme
+   FIB Wiki — Tactical Minimalist Dark System (Linear × PRTS Inspired)
+   Zero AI imagery · Pure Zinc Monochrome · Single Crimson Signal
    ========================================================================== */
 
 :root,
 .dark {
-  --fib-obsidian: #08070a;
-  --fib-obsidian-soft: #100d13;
-  --fib-obsidian-card: #151119;
-  --fib-obsidian-elevated: #1c1622;
-  --fib-crimson: #c83745;
-  --fib-crimson-bright: #e85d68;
-  --fib-crimson-dim: rgba(200, 55, 69, 0.16);
-  --fib-gold: #cfa86b;
-  --fib-gold-bright: #ebd09e;
-  --fib-gold-dim: rgba(207, 168, 107, 0.14);
-  --fib-bone: #ece5da;
-  --fib-ash: #a89d92;
-  --fib-muted: #70655e;
-  --fib-border: rgba(207, 168, 107, 0.16);
-  --fib-border-strong: rgba(207, 168, 107, 0.34);
+  --fib-bg: #09090b;
+  --fib-surface: #0e0e11;
+  --fib-surface-2: #141418;
+  --fib-border: rgba(255, 255, 255, 0.08);
+  --fib-border-hover: rgba(255, 255, 255, 0.18);
+  --fib-accent: #e11d48;
+  --fib-accent-soft: rgba(225, 29, 72, 0.14);
+  --fib-text: #fafafa;
+  --fib-text-2: #a1a1aa;
+  --fib-text-3: #71717a;
 
-  /* Override VitePress Core Tokens */
-  --vp-font-family-base: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --vp-font-family-base: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --vp-font-family-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --vp-c-bg: #08070a;
-  --vp-c-bg-alt: #0d0b10;
-  --vp-c-bg-elv: #141018;
-  --vp-c-bg-soft: #130f17;
+  --vp-c-bg: #09090b;
+  --vp-c-bg-alt: #0c0c0f;
+  --vp-c-bg-elv: #121216;
+  --vp-c-bg-soft: #111115;
 
-  --vp-c-text-1: #ece5da;
-  --vp-c-text-2: #b3a79c;
-  --vp-c-text-3: #7c7068;
+  --vp-c-text-1: #fafafa;
+  --vp-c-text-2: #a1a1aa;
+  --vp-c-text-3: #71717a;
 
-  --vp-c-border: rgba(207, 168, 107, 0.16);
-  --vp-c-divider: rgba(207, 168, 107, 0.13);
-  --vp-c-gutter: rgba(207, 168, 107, 0.12);
+  --vp-c-border: rgba(255, 255, 255, 0.08);
+  --vp-c-divider: rgba(255, 255, 255, 0.07);
+  --vp-c-gutter: rgba(255, 255, 255, 0.06);
 
-  --vp-c-brand-1: #dca968;
-  --vp-c-brand-2: #c83745;
-  --vp-c-brand-3: #b02a37;
-  --vp-c-brand-soft: rgba(200, 55, 69, 0.16);
+  --vp-c-brand-1: #f43f5e;
+  --vp-c-brand-2: #e11d48;
+  --vp-c-brand-3: #be123c;
+  --vp-c-brand-soft: rgba(225, 29, 72, 0.14);
 
-  --vp-nav-bg-color: rgba(8, 7, 10, 0.78);
-  --vp-sidebar-bg-color: #0b090e;
-  --vp-local-nav-bg-color: rgba(11, 9, 14, 0.88);
+  --vp-nav-bg-color: rgba(9, 9, 11, 0.78);
+  --vp-sidebar-bg-color: #09090b;
+  --vp-local-nav-bg-color: rgba(9, 9, 11, 0.88);
 }
 
-/* Global Atmosphere */
 html,
 body {
-  background-color: var(--fib-obsidian) !important;
-  color: var(--fib-bone);
+  background-color: var(--fib-bg) !important;
+  color: var(--fib-text);
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  background:
-    radial-gradient(ellipse 70% 45% at 50% -10%, rgba(168, 36, 52, 0.14), transparent 70%),
-    radial-gradient(ellipse 45% 40% at 88% 18%, rgba(207, 168, 107, 0.06), transparent 70%),
-    radial-gradient(ellipse 55% 45% at 10% 85%, rgba(140, 28, 42, 0.08), transparent 70%);
-}
-
-#app {
-  position: relative;
-  z-index: 1;
-}
-
-/* Frosted Obsidian Navbar */
+/* Crisp Frosted Navbar */
 .VPNavBar {
-  background-color: rgba(8, 7, 10, 0.74) !important;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(207, 168, 107, 0.14) !important;
+  background-color: rgba(9, 9, 11, 0.78) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
 }
 
 .VPNavBar .content-body {
@@ -85,198 +63,200 @@ body::before {
 }
 
 .VPNavBarTitle .title {
-  font-family: 'Noto Serif SC', 'Cinzel', serif;
-  font-weight: 700;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.9rem !important;
+  font-weight: 600;
   letter-spacing: 0.06em;
-  color: var(--fib-gold-bright) !important;
+  color: #fafafa !important;
 }
 
 .VPNavBarMenuLink {
-  font-size: 0.92rem !important;
-  letter-spacing: 0.03em;
-  transition: color 0.2s ease;
+  font-size: 0.88rem !important;
+  color: #a1a1aa !important;
+  transition: color 0.16s ease;
 }
 
 .VPNavBarMenuLink:hover,
 .VPNavBarMenuLink.active {
-  color: var(--fib-gold-bright) !important;
+  color: #fafafa !important;
 }
 
-/* Search Button Polish */
+/* Search Pill */
 .DocSearch-Button {
-  background-color: rgba(22, 17, 26, 0.85) !important;
-  border: 1px solid rgba(207, 168, 107, 0.22) !important;
-  border-radius: 999px !important;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+  background-color: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-radius: 8px !important;
+  transition: border-color 0.16s ease, background-color 0.16s ease !important;
 }
 
 .DocSearch-Button:hover {
-  border-color: rgba(207, 168, 107, 0.5) !important;
-  box-shadow: 0 0 18px rgba(200, 55, 69, 0.16) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  background-color: rgba(255, 255, 255, 0.06) !important;
 }
 
-/* Sidebar Refinement */
+/* Minimal Sidebar */
 .VPSidebar {
-  background: linear-gradient(180deg, #0b090e 0%, #09070b 100%) !important;
-  border-right: 1px solid rgba(207, 168, 107, 0.12) !important;
+  background-color: #09090b !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.07) !important;
 }
 
 .VPSidebarItem.level-0 > .item > .text {
-  font-family: 'Noto Serif SC', serif;
-  color: var(--fib-gold) !important;
-  font-size: 0.88rem !important;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.75rem !important;
+  font-weight: 600;
   letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #71717a !important;
 }
 
 .VPSidebarItem.is-active > .item > .link > .text {
-  color: var(--fib-crimson-bright) !important;
+  color: #fafafa !important;
   font-weight: 600;
 }
 
-/* Article Typography & Grimoire Reading Feel */
+.VPSidebarItem.is-active > .item > .indicator {
+  background-color: var(--fib-accent) !important;
+}
+
+/* Clean Editorial Document Typography */
 .vp-doc h1 {
-  font-family: 'Noto Serif SC', 'Cinzel', serif;
-  font-weight: 900;
-  letter-spacing: 0.04em;
-  background: linear-gradient(135deg, #f5e6c8 0%, #cfa86b 55%, #d96b70 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  padding-bottom: 0.45rem;
-  border-bottom: 1px solid rgba(207, 168, 107, 0.22);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #fafafa;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .vp-doc h2 {
-  font-family: 'Noto Serif SC', serif;
-  font-weight: 700;
-  color: var(--fib-gold-bright);
-  border-top: 1px solid rgba(207, 168, 107, 0.14);
-  letter-spacing: 0.03em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #f4f4f5;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .vp-doc h3 {
-  font-family: 'Noto Serif SC', serif;
-  color: #e8d3b5;
+  font-weight: 600;
+  color: #e4e4e7;
 }
 
 .vp-doc p,
 .vp-doc li {
-  line-height: 1.82;
-  color: #dcd3c6;
+  line-height: 1.78;
+  color: #d4d4d8;
 }
 
 .vp-doc a {
-  color: var(--fib-gold-bright);
-  text-decoration-color: rgba(207, 168, 107, 0.4);
+  color: #fafafa;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.25);
   text-underline-offset: 4px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
 .vp-doc a:hover {
-  color: var(--fib-crimson-bright);
-  text-decoration-color: var(--fib-crimson-bright);
+  color: #f43f5e;
+  text-decoration-color: #f43f5e;
 }
 
-/* Tables in Reference & Guides */
+/* Crisp Minimal Tables */
 .vp-doc table {
   display: table;
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  background: rgba(18, 14, 22, 0.85);
-  border: 1px solid rgba(207, 168, 107, 0.18);
-  border-radius: 12px;
+  background: #0e0e11;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
   overflow: hidden;
   margin: 1.4rem 0;
 }
 
 .vp-doc th {
-  background: linear-gradient(180deg, rgba(207, 168, 107, 0.14), rgba(207, 168, 107, 0.06));
-  color: var(--fib-gold-bright);
-  font-family: 'Noto Serif SC', serif;
-  font-weight: 700;
-  font-size: 0.88rem;
+  background: #131317;
+  color: #a1a1aa;
+  font-size: 0.8rem;
+  font-weight: 600;
   letter-spacing: 0.03em;
-  border-bottom: 1px solid rgba(207, 168, 107, 0.24) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
   border-top: none !important;
   border-left: none !important;
   border-right: none !important;
-  padding: 12px 14px;
+  padding: 11px 14px;
 }
 
 .vp-doc td {
-  border-top: 1px solid rgba(207, 168, 107, 0.08) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
   border-bottom: none !important;
   border-left: none !important;
   border-right: none !important;
-  padding: 11px 14px;
-  color: #ded5c8;
-  font-size: 0.92rem;
+  padding: 10px 14px;
+  color: #d4d4d8;
+  font-size: 0.9rem;
 }
 
 .vp-doc tr:nth-child(2n) {
-  background-color: rgba(255, 255, 255, 0.018);
+  background-color: rgba(255, 255, 255, 0.015);
 }
 
 .vp-doc tbody tr:hover {
-  background-color: rgba(200, 55, 69, 0.08);
+  background-color: rgba(255, 255, 255, 0.035);
 }
 
-/* Custom Callout Blocks */
+/* Minimal Callouts */
 .vp-doc .custom-block {
-  border-radius: 12px;
-  border: 1px solid rgba(207, 168, 107, 0.22);
-  background: rgba(20, 15, 24, 0.82);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: #0e0e11;
 }
 
 .vp-doc .custom-block.tip {
-  border-left: 3px solid var(--fib-gold);
+  border-left: 2px solid #a1a1aa;
 }
 
 .vp-doc .custom-block.warning {
-  border-left: 3px solid #e09145;
+  border-left: 2px solid #f59e0b;
 }
 
 .vp-doc .custom-block.danger {
-  border-left: 3px solid var(--fib-crimson);
-  background: rgba(45, 14, 20, 0.55);
+  border-left: 2px solid #e11d48;
+  background: rgba(225, 29, 72, 0.05);
 }
 
 .vp-doc blockquote {
-  border-left: 3px solid var(--fib-crimson);
-  background: rgba(200, 55, 69, 0.06);
-  padding: 0.8rem 1.2rem;
-  border-radius: 0 10px 10px 0;
-  color: #cbbba8;
+  border-left: 2px solid #e11d48;
+  background: rgba(255, 255, 255, 0.02);
+  padding: 0.75rem 1.1rem;
+  border-radius: 0 8px 8px 0;
+  color: #a1a1aa;
 }
 
 .vp-doc :not(pre) > code {
-  background-color: rgba(207, 168, 107, 0.1);
-  border: 1px solid rgba(207, 168, 107, 0.18);
-  color: #ebd09e;
-  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f4f4f5;
+  border-radius: 5px;
   padding: 2px 6px;
+  font-size: 0.86em;
 }
 
-/* Full-bleed page layout helpers */
 .VPPage {
   padding-bottom: 0 !important;
 }
 
-/* Subtle Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #09070c;
+  background: #09090b;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(207, 168, 107, 0.26);
+  background: rgba(255, 255, 255, 0.14);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(200, 55, 69, 0.55);
+  background: rgba(255, 255, 255, 0.28);
 }

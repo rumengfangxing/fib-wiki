@@ -1,35 +1,35 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: '菌染亵渎 · FIB 典籍',
-  description: 'Fungal Infection : Blasphemy 官方整合包百科、玩家攻略与实时图鉴库',
+  title: '菌染亵渎 · FIB Wiki',
+  description: 'Fungal Infection : Blasphemy 官方整合包玩家百科与实时图鉴库',
   lang: 'zh-CN',
   base: process.env.VITEPRESS_BASE || '/',
   appearance: 'force-dark',
   head: [
-    ['meta', { name: 'theme-color', content: '#08070a' }],
+    ['meta', { name: 'theme-color', content: '#09090b' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.loli.net' }],
     ['link', { rel: 'preconnect', href: 'https://gstatic.loli.net', crossorigin: '' }],
     [
       'link',
       {
         rel: 'stylesheet',
-        href: 'https://fonts.loli.net/css2?family=Cinzel:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;700;900&display=swap'
+        href: 'https://fonts.loli.net/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap'
       }
     ]
   ],
   themeConfig: {
-    siteTitle: '菌染亵渎 FIB',
+    siteTitle: 'FIB // 菌染亵渎',
     search: {
       provider: 'local',
       options: {
         translations: {
           button: {
-            buttonText: '检索典籍',
-            buttonAriaLabel: '检索典籍'
+            buttonText: '搜索百科',
+            buttonAriaLabel: '搜索百科'
           },
           modal: {
-            noResultsText: '未在典籍中找到匹配词条',
+            noResultsText: '未找到匹配词条',
             resetButtonTitle: '清除条件',
             footer: {
               selectText: '选择',
@@ -60,7 +60,7 @@ export default defineConfig({
           items: [{ text: '百科目录索引', link: '/guides/' }]
         },
         {
-          text: '1. 入门与进程总览',
+          text: '01 / 入门与进程总览',
           collapsed: false,
           items: [
             { text: '整合包介绍与特色', link: '/guides/intro' },
@@ -70,7 +70,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '2. 生存、生理与饮食',
+          text: '02 / 生存、生理与饮食',
           collapsed: false,
           items: [
             { text: '体温、部位伤与恢复机制', link: '/guides/lso-survival' },
@@ -79,7 +79,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '3. 菌染生态与强敌图鉴',
+          text: '03 / 菌染生态与强敌图鉴',
           collapsed: false,
           items: [
             { text: '孢子演化与反制法则', link: '/guides/spore-ecology' },
@@ -88,7 +88,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '4. 枪械、近战与战术战斗',
+          text: '04 / 枪械、近战与战术战斗',
           collapsed: false,
           items: [
             { text: 'TACZ 枪械与弹药产线', link: '/guides/tacz-firearms' },
@@ -97,7 +97,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '5. 工业、血肉与物流机动',
+          text: '05 / 工业、血肉与物流机动',
           collapsed: false,
           items: [
             { text: '机械动力与弹药/冷链产线', link: '/guides/create-industry' },
@@ -106,7 +106,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '6. 禁忌魔法与饰品构筑',
+          text: '06 / 禁忌魔法与饰品构筑',
           collapsed: false,
           items: [
             { text: '诡厄四层古卷与自定义仪式', link: '/guides/goety-scrolls' },
@@ -114,7 +114,7 @@ export default defineConfig({
           ]
         },
         {
-          text: '7. 经济贸易、聚落与同伴',
+          text: '07 / 经济贸易、聚落与同伴',
           collapsed: false,
           items: [
             { text: '黑市商店与现金流路线', link: '/guides/economy-blackmarket' },
@@ -125,7 +125,7 @@ export default defineConfig({
       ],
       '/reference/': [
         {
-          text: '整合包实时档案',
+          text: '实时档案',
           items: [
             { text: '交互式图鉴检索台', link: '/codex' },
             { text: '古卷与研究树', link: '/reference/scrolls' },
