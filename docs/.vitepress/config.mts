@@ -4,7 +4,7 @@ export default defineConfig({
   title: '菌染亵渎 FIB Wiki',
   description: 'Fungal Infection : Blasphemy 整合包官方攻略站与资料检索库',
   lang: 'zh-CN',
-  base: '/fib-wiki/',
+  base: process.env.VITEPRESS_BASE || '/',
   appearance: 'dark',
   themeConfig: {
     search: {

@@ -69,6 +69,8 @@ jobs:
 
       - name: Install & Build VitePress
         working-directory: fib-wiki
+        env:
+          VITEPRESS_BASE: /fib-wiki/
         run: |
           npm install
           npm run docs:build
