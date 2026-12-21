@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:36:09.662287+00:00",
+  "generated_at": "2026-12-21T14:47:28.708400+00:00",
   "scrolls": [
     {
       "id": "fib:soul_research_scroll",
@@ -2163,6 +2163,102 @@
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/ApricityUI-forge-1.20.1-1.3.1-lite.jar` 与 `mods/ApricityUI-forge-1.20.1-1.3.1-lite.jar` 重复存在",
+      "file": "DLC/优化/ApricityUI-forge-1.20.1-1.3.1-lite.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/AsyncParticles-20.1.4.7-1.20.1.jar` 与 `mods/AsyncParticles-20.1.4.7-1.20.1.jar` 重复存在",
+      "file": "DLC/优化/AsyncParticles-20.1.4.7-1.20.1.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/BetterF3-7.0.2-Forge-1.20.1.jar` 与 `mods/BetterF3-7.0.2-Forge-1.20.1.jar` 重复存在",
+      "file": "DLC/优化/BetterF3-7.0.2-Forge-1.20.1.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/Brute-Force-Culling-Revived-forge-1.20.1-2.2.6.jar` 与 `mods/Brute-Force-Culling-Revived-forge-1.20.1-2.2.6.jar` 重复存在",
+      "file": "DLC/优化/Brute-Force-Culling-Revived-forge-1.20.1-2.2.6.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/CreateLazyTick-2.7.33-6.0.x-forge-1.20.1.jar` 与 `mods/CreateLazyTick-2.7.33-6.0.x-forge-1.20.1.jar` 重复存在",
+      "file": "DLC/优化/CreateLazyTick-2.7.33-6.0.x-forge-1.20.1.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/DLC-Manager-5.0.0-beta1-forge-1.20.1.jar` 与 `mods/DLC-Manager-5.0.0-beta1-forge-1.20.1.jar` 重复存在",
+      "file": "DLC/优化/DLC-Manager-5.0.0-beta1-forge-1.20.1.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/FastFurnace-1.20.1-8.0.2.jar` 与 `mods/FastFurnace-1.20.1-8.0.2.jar` 重复存在",
+      "file": "DLC/优化/FastFurnace-1.20.1-8.0.2.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/FastSuite-1.20.1-5.1.2.jar` 与 `mods/FastSuite-1.20.1-5.1.2.jar` 重复存在",
+      "file": "DLC/优化/FastSuite-1.20.1-5.1.2.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/Fastquit-3.0.2+1.20.1forge.jar` 与 `mods/Fastquit-3.0.2+1.20.1forge.jar` 重复存在",
+      "file": "DLC/优化/Fastquit-3.0.2+1.20.1forge.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/Harium-mc1.20.1-2.0-cumulative-hotfix-v2.jar` 与 `mods/Harium-mc1.20.1-2.0-cumulative-hotfix-v2.jar` 重复存在",
+      "file": "DLC/优化/Harium-mc1.20.1-2.0-cumulative-hotfix-v2.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/ImmediatelyFast-Forge-1.5.5+1.20.4.jar` 与 `mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar` 重复存在",
+      "file": "DLC/优化/ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/Ixeris-4.6.11-1.20.1-forge.jar` 与 `mods/Ixeris-4.6.11-1.20.1-forge.jar` 重复存在",
+      "file": "DLC/优化/Ixeris-4.6.11-1.20.1-forge.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/Kerria-1.4.0-1.20.1-forge.jar` 与 `mods/Kerria-1.4.0-1.20.1-forge.jar` 重复存在",
+      "file": "DLC/优化/Kerria-1.4.0-1.20.1-forge.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar` 与 `mods/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar` 重复存在",
+      "file": "DLC/优化/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/Log-Begone-Forge-1.20.1-1.0.8.jar` 与 `mods/Log-Begone-Forge-1.20.1-1.0.8.jar` 重复存在",
+      "file": "DLC/优化/Log-Begone-Forge-1.20.1-1.0.8.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
+      "message": "`DLC/优化/YeetusExperimentus-Forge-2.3.0-build.4+mc1.20.1.jar` 与 `mods/YeetusExperimentus-Forge-2.3.0-build.4+mc1.20.1.jar` 重复存在",
+      "file": "DLC/优化/YeetusExperimentus-Forge-2.3.0-build.4+mc1.20.1.jar"
+    },
+    {
+      "severity": "P2",
+      "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/[万用皮肤补丁] CustomSkinLoader_ForgeV2-14.26.1.jar` 与 `mods/[万用皮肤补丁] CustomSkinLoader_ForgeV2-14.26.1.jar` 重复存在",
       "file": "DLC/优化/[万用皮肤补丁] CustomSkinLoader_ForgeV2-14.26.1.jar"
     },
@@ -2193,32 +2289,14 @@
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/ApricityUI-forge-1.20.1-1.3.1-lite.jar` 与 `mods/ApricityUI-forge-1.20.1-1.3.1-lite.jar` 重复存在",
-      "file": "DLC/优化/ApricityUI-forge-1.20.1-1.3.1-lite.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/asynclogger-2.2.3+1.20.1-forge.jar` 与 `mods/asynclogger-2.2.3+1.20.1-forge.jar` 重复存在",
       "file": "DLC/优化/asynclogger-2.2.3+1.20.1-forge.jar"
     },
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/AsyncParticles-20.1.4.7-1.20.1.jar` 与 `mods/AsyncParticles-20.1.4.7-1.20.1.jar` 重复存在",
-      "file": "DLC/优化/AsyncParticles-20.1.4.7-1.20.1.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/betterbiomeblend-forge-1.20.1-1.4.0.jar` 与 `mods/betterbiomeblend-forge-1.20.1-1.4.0.jar` 重复存在",
       "file": "DLC/优化/betterbiomeblend-forge-1.20.1-1.4.0.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/BetterF3-7.0.2-Forge-1.20.1.jar` 与 `mods/BetterF3-7.0.2-Forge-1.20.1.jar` 重复存在",
-      "file": "DLC/优化/BetterF3-7.0.2-Forge-1.20.1.jar"
     },
     {
       "severity": "P2",
@@ -2231,12 +2309,6 @@
       "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/bons_and_furious-1.1.0.jar` 与 `mods/bons_and_furious-1.1.0.jar` 重复存在",
       "file": "DLC/优化/bons_and_furious-1.1.0.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/Brute-Force-Culling-Revived-forge-1.20.1-2.2.6.jar` 与 `mods/Brute-Force-Culling-Revived-forge-1.20.1-2.2.6.jar` 重复存在",
-      "file": "DLC/优化/Brute-Force-Culling-Revived-forge-1.20.1-2.2.6.jar"
     },
     {
       "severity": "P2",
@@ -2259,12 +2331,6 @@
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/CreateLazyTick-2.7.33-6.0.x-forge-1.20.1.jar` 与 `mods/CreateLazyTick-2.7.33-6.0.x-forge-1.20.1.jar` 重复存在",
-      "file": "DLC/优化/CreateLazyTick-2.7.33-6.0.x-forge-1.20.1.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/createthreadedtrains-forge-1.20.1-1.0.0.jar` 与 `mods/createthreadedtrains-forge-1.20.1-1.0.0.jar` 重复存在",
       "file": "DLC/优化/createthreadedtrains-forge-1.20.1-1.0.0.jar"
     },
@@ -2273,12 +2339,6 @@
       "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/deuf-1.20.1-1.3.jar` 与 `mods/deuf-1.20.1-1.3.jar` 重复存在",
       "file": "DLC/优化/deuf-1.20.1-1.3.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/DLC-Manager-5.0.0-beta1-forge-1.20.1.jar` 与 `mods/DLC-Manager-5.0.0-beta1-forge-1.20.1.jar` 重复存在",
-      "file": "DLC/优化/DLC-Manager-5.0.0-beta1-forge-1.20.1.jar"
     },
     {
       "severity": "P2",
@@ -2313,32 +2373,14 @@
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/FastFurnace-1.20.1-8.0.2.jar` 与 `mods/FastFurnace-1.20.1-8.0.2.jar` 重复存在",
-      "file": "DLC/优化/FastFurnace-1.20.1-8.0.2.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/fastjei-2.3-all.jar` 与 `mods/fastjei-2.3-all.jar` 重复存在",
       "file": "DLC/优化/fastjei-2.3-all.jar"
     },
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/Fastquit-3.0.2+1.20.1forge.jar` 与 `mods/Fastquit-3.0.2+1.20.1forge.jar` 重复存在",
-      "file": "DLC/优化/Fastquit-3.0.2+1.20.1forge.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/fastsounds-0.5.jar` 与 `mods/fastsounds-0.5.jar` 重复存在",
       "file": "DLC/优化/fastsounds-0.5.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/FastSuite-1.20.1-5.1.2.jar` 与 `mods/FastSuite-1.20.1-5.1.2.jar` 重复存在",
-      "file": "DLC/优化/FastSuite-1.20.1-5.1.2.jar"
     },
     {
       "severity": "P2",
@@ -2385,26 +2427,8 @@
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/Harium-mc1.20.1-2.0-cumulative-hotfix-v2.jar` 与 `mods/Harium-mc1.20.1-2.0-cumulative-hotfix-v2.jar` 重复存在",
-      "file": "DLC/优化/Harium-mc1.20.1-2.0-cumulative-hotfix-v2.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/ImmediatelyFast-Forge-1.5.5+1.20.4.jar` 与 `mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar` 重复存在",
-      "file": "DLC/优化/ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/immersive_optimization-forge-1.20.1-0.2.0.jar` 与 `mods/immersive_optimization-forge-1.20.1-0.2.0.jar` 重复存在",
       "file": "DLC/优化/immersive_optimization-forge-1.20.1-0.2.0.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/Ixeris-4.6.11-1.20.1-forge.jar` 与 `mods/Ixeris-4.6.11-1.20.1-forge.jar` 重复存在",
-      "file": "DLC/优化/Ixeris-4.6.11-1.20.1-forge.jar"
     },
     {
       "severity": "P2",
@@ -2417,18 +2441,6 @@
       "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/jsonate-1.0.1.jar` 与 `mods/jsonate-1.0.1.jar` 重复存在",
       "file": "DLC/优化/jsonate-1.0.1.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/Kerria-1.4.0-1.20.1-forge.jar` 与 `mods/Kerria-1.4.0-1.20.1-forge.jar` 重复存在",
-      "file": "DLC/优化/Kerria-1.4.0-1.20.1-forge.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar` 与 `mods/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar` 重复存在",
-      "file": "DLC/优化/Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar"
     },
     {
       "severity": "P2",
@@ -2459,12 +2471,6 @@
       "category": "duplicate_dlc_jar",
       "message": "`DLC/优化/lmft-1.0.4+1.20.1-forge.jar` 与 `mods/lmft-1.0.4+1.20.1-forge.jar` 重复存在",
       "file": "DLC/优化/lmft-1.0.4+1.20.1-forge.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/Log-Begone-Forge-1.20.1-1.0.8.jar` 与 `mods/Log-Begone-Forge-1.20.1-1.0.8.jar` 重复存在",
-      "file": "DLC/优化/Log-Begone-Forge-1.20.1-1.0.8.jar"
     },
     {
       "severity": "P2",
@@ -2553,14 +2559,14 @@
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/YeetusExperimentus-Forge-2.3.0-build.4+mc1.20.1.jar` 与 `mods/YeetusExperimentus-Forge-2.3.0-build.4+mc1.20.1.jar` 重复存在",
-      "file": "DLC/优化/YeetusExperimentus-Forge-2.3.0-build.4+mc1.20.1.jar"
+      "message": "`DLC/优化/zstdnet-1.20.1-forge-1.5.0.jar` 与 `mods/zstdnet-1.20.1-forge-1.5.0.jar` 重复存在",
+      "file": "DLC/优化/zstdnet-1.20.1-forge-1.5.0.jar"
     },
     {
       "severity": "P2",
       "category": "duplicate_dlc_jar",
-      "message": "`DLC/优化/zstdnet-1.20.1-forge-1.5.0.jar` 与 `mods/zstdnet-1.20.1-forge-1.5.0.jar` 重复存在",
-      "file": "DLC/优化/zstdnet-1.20.1-forge-1.5.0.jar"
+      "message": "`DLC/开发模组/IBEEditor-1.20-2.2.8-forge.jar` 与 `mods/IBEEditor-1.20-2.2.8-forge.jar` 重复存在",
+      "file": "DLC/开发模组/IBEEditor-1.20-2.2.8-forge.jar"
     },
     {
       "severity": "P2",
@@ -2573,12 +2579,6 @@
       "category": "duplicate_dlc_jar",
       "message": "`DLC/开发模组/[可视化配方编写] visual_recipe_editor1.20.1-1.1.0.jar` 与 `mods/[可视化配方编写] visual_recipe_editor1.20.1-1.1.0.jar` 重复存在",
       "file": "DLC/开发模组/[可视化配方编写] visual_recipe_editor1.20.1-1.1.0.jar"
-    },
-    {
-      "severity": "P2",
-      "category": "duplicate_dlc_jar",
-      "message": "`DLC/开发模组/IBEEditor-1.20-2.2.8-forge.jar` 与 `mods/IBEEditor-1.20-2.2.8-forge.jar` 重复存在",
-      "file": "DLC/开发模组/IBEEditor-1.20-2.2.8-forge.jar"
     },
     {
       "severity": "P2",
