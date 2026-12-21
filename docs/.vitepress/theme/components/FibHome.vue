@@ -64,7 +64,7 @@ function handleCardMove(e: MouseEvent) {
 
 <template>
   <div class="fib-min-home">
-    <!-- Minimalist Tactical Hero with Real-Time Procedural Canvas -->
+    <!-- Hero Cover Featuring Full Pixel Emblem Logo -->
     <section class="hero-stage">
       <SporeFieldCanvas />
       <div class="hero-radial-fade" aria-hidden="true"></div>
@@ -72,19 +72,30 @@ function handleCardMove(e: MouseEvent) {
       <div class="hero-inner">
         <div class="status-pill">
           <span class="pulse-dot"></span>
-          <span>ONLINE // MC 1.20.1 · FORGE 47.4</span>
+          <span>MC 1.20.1 · FORGE 47.4 · 官方玩家百科</span>
         </div>
 
-        <h1 class="hero-title">菌染亵渎</h1>
-        <p class="hero-subtitle">FUNGAL INFECTION : BLASPHEMY</p>
+        <h1 class="sr-only">菌染亵渎 Fungal Infection : Blasphemy 官方百科</h1>
+
+        <div class="hero-logo-wrap">
+          <div class="hero-logo-aura" aria-hidden="true"></div>
+          <img
+            :src="withBase('/logo-hero.png')"
+            alt="Fungal Infection : Blasphemy"
+            class="hero-logo-img"
+            width="1024"
+            height="515"
+          />
+        </div>
+
+        <p class="hero-cn-tag">菌染亵渎 // 断电废都 · 孢子演化 · 枪火机械 · 禁忌仪式</p>
 
         <p class="hero-desc">
-          暗黑硬核生存、孢子生态演化、枪火机械与禁忌仪式的官方百科与实时图鉴库。<br />
-          无冗余黑话，覆盖全部 271 个模组与自研系统。
+          面向玩家的完整实测百科与实时图鉴库，覆盖全部 271 个模组与自研系统。
         </p>
 
         <div class="hero-actions">
-          <a :href="withBase('/guides/intro')" class="btn-solid">
+          <a :href="withBase('/guides/intro')" class="btn-crimson">
             <span>新人 30 秒初识</span>
             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="15" height="15">
               <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
@@ -94,7 +105,7 @@ function handleCardMove(e: MouseEvent) {
           <a :href="withBase('/codex')" class="btn-ghost">图鉴检索台</a>
         </div>
 
-        <!-- Razor-Sharp Hairline Telemetry Grid -->
+        <!-- Crisp Pixel-Border Telemetry Grid -->
         <div class="telemetry-grid">
           <div v-for="s in stats" :key="s.label" class="telemetry-cell">
             <div class="telemetry-code">{{ s.label }}</div>
@@ -165,22 +176,34 @@ function handleCardMove(e: MouseEvent) {
 </template>
 
 <style scoped>
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .fib-min-home {
   position: relative;
-  background: #09090b;
-  color: #fafafa;
+  background: #09080a;
+  color: #e8e3da;
   overflow-x: clip;
 }
 
-/* Hero */
+/* Hero Cover */
 .hero-stage {
   position: relative;
-  min-height: 76vh;
+  min-height: 78vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 96px 24px 68px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 72px 24px 64px;
+  border-bottom: 1px solid rgba(232, 227, 218, 0.08);
   overflow: hidden;
 }
 
@@ -189,14 +212,15 @@ function handleCardMove(e: MouseEvent) {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 62% 52% at 50% 42%, transparent 0%, rgba(9, 9, 11, 0.72) 72%, #09090b 100%),
-    radial-gradient(ellipse 40% 30% at 50% 0%, rgba(225, 29, 72, 0.09), transparent 70%);
+    radial-gradient(ellipse 68% 58% at 50% 42%, transparent 0%, rgba(9, 8, 10, 0.72) 74%, #09080a 100%),
+    radial-gradient(ellipse 46% 32% at 50% 24%, rgba(184, 50, 62, 0.13), transparent 72%),
+    radial-gradient(ellipse 30% 22% at 50% 18%, rgba(154, 184, 38, 0.06), transparent 65%);
 }
 
 .hero-inner {
   position: relative;
   z-index: 2;
-  max-width: 820px;
+  max-width: 860px;
   width: 100%;
   text-align: center;
   display: flex;
@@ -209,23 +233,23 @@ function handleCardMove(e: MouseEvent) {
   align-items: center;
   gap: 8px;
   padding: 5px 13px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(14, 14, 17, 0.82);
+  border-radius: 4px;
+  border: 1px solid rgba(232, 227, 218, 0.12);
+  background: rgba(16, 14, 17, 0.86);
   backdrop-filter: blur(8px);
   font-family: var(--vp-font-family-mono);
   font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  color: #a1a1aa;
-  margin-bottom: 24px;
+  letter-spacing: 0.09em;
+  color: #a39d94;
+  margin-bottom: 18px;
 }
 
 .pulse-dot {
   width: 6px;
   height: 6px;
-  border-radius: 50%;
-  background: #f43f5e;
-  box-shadow: 0 0 8px rgba(244, 63, 94, 0.85);
+  border-radius: 1px;
+  background: #9ab826;
+  box-shadow: 0 0 8px rgba(154, 184, 38, 0.85);
   animation: pulseDot 2.4s ease-in-out infinite;
 }
 
@@ -234,29 +258,59 @@ function handleCardMove(e: MouseEvent) {
   50% { opacity: 0.45; transform: scale(0.85); }
 }
 
-.hero-title {
-  margin: 0;
-  font-size: clamp(2.8rem, 6.5vw, 4.4rem);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  color: #fafafa;
+/* Full Emblem Logo Showcase */
+.hero-logo-wrap {
+  position: relative;
+  width: min(640px, 92vw);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.hero-subtitle {
-  margin: 12px 0 0;
+.hero-logo-aura {
+  position: absolute;
+  inset: 10% 8%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(184, 50, 62, 0.24) 0%, rgba(154, 184, 38, 0.07) 48%, transparent 74%);
+  filter: blur(28px);
+  pointer-events: none;
+}
+
+.hero-logo-img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.78)) drop-shadow(0 0 18px rgba(184, 50, 62, 0.2));
+  animation: logoFloat 6s ease-in-out infinite;
+}
+
+@keyframes logoFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-logo-img { animation: none; }
+}
+
+.hero-cn-tag {
+  margin: 18px 0 0;
   font-family: var(--vp-font-family-mono);
-  font-size: clamp(0.76rem, 1.4vw, 0.9rem);
-  letter-spacing: 0.28em;
-  color: #71717a;
+  font-size: clamp(0.76rem, 1.35vw, 0.9rem);
+  letter-spacing: 0.14em;
+  color: #cfc9bf;
 }
 
 .hero-desc {
-  margin: 22px 0 0;
-  max-width: 560px;
-  font-size: 0.98rem;
-  line-height: 1.78;
-  color: #a1a1aa;
+  margin: 10px 0 0;
+  max-width: 540px;
+  font-size: 0.94rem;
+  line-height: 1.72;
+  color: #8f8980;
 }
 
 .hero-actions {
@@ -264,25 +318,28 @@ function handleCardMove(e: MouseEvent) {
   flex-wrap: wrap;
   justify-content: center;
   gap: 10px;
-  margin-top: 32px;
+  margin-top: 26px;
 }
 
-.btn-solid {
+.btn-crimson {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   padding: 10px 22px;
-  border-radius: 8px;
-  background: #fafafa;
-  color: #09090b !important;
+  border-radius: 5px;
+  background: #b8323e;
+  border: 1px solid rgba(232, 227, 218, 0.16);
+  color: #faf7f2 !important;
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none !important;
-  transition: transform 0.16s ease, background-color 0.16s ease;
+  box-shadow: 0 4px 18px rgba(184, 50, 62, 0.28);
+  transition: transform 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
 }
 
-.btn-solid:hover {
-  background: #e4e4e7;
+.btn-crimson:hover {
+  background: #cc3a47;
+  box-shadow: 0 6px 22px rgba(212, 66, 78, 0.38);
   transform: translateY(-1px);
 }
 
@@ -291,10 +348,10 @@ function handleCardMove(e: MouseEvent) {
   align-items: center;
   gap: 8px;
   padding: 10px 20px;
-  border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background: rgba(14, 14, 17, 0.8);
-  color: #e4e4e7 !important;
+  border-radius: 5px;
+  border: 1px solid rgba(232, 227, 218, 0.16);
+  background: rgba(16, 14, 17, 0.85);
+  color: #e8e3da !important;
   font-size: 0.9rem;
   font-weight: 500;
   text-decoration: none !important;
@@ -302,42 +359,42 @@ function handleCardMove(e: MouseEvent) {
 }
 
 .btn-outline:hover {
-  border-color: rgba(255, 255, 255, 0.32);
-  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(154, 184, 38, 0.5);
+  background: rgba(154, 184, 38, 0.07);
 }
 
 .btn-ghost {
   display: inline-flex;
   align-items: center;
   padding: 10px 16px;
-  border-radius: 8px;
-  color: #a1a1aa !important;
+  border-radius: 5px;
+  color: #a39d94 !important;
   font-size: 0.88rem;
   text-decoration: none !important;
   transition: color 0.16s ease;
 }
 
 .btn-ghost:hover {
-  color: #fafafa !important;
+  color: #e8e3da !important;
 }
 
 /* Telemetry Hairline Grid */
 .telemetry-grid {
-  margin-top: 52px;
+  margin-top: 42px;
   width: 100%;
   max-width: 720px;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 10px;
+  background: rgba(232, 227, 218, 0.09);
+  border: 1px solid rgba(232, 227, 218, 0.09);
+  border-radius: 6px;
   overflow: hidden;
 }
 
 .telemetry-cell {
-  background: rgba(12, 12, 15, 0.9);
-  padding: 16px 12px;
+  background: rgba(14, 12, 15, 0.92);
+  padding: 15px 12px;
   text-align: center;
 }
 
@@ -345,21 +402,21 @@ function handleCardMove(e: MouseEvent) {
   font-family: var(--vp-font-family-mono);
   font-size: 0.65rem;
   letter-spacing: 0.12em;
-  color: #52525b;
+  color: #6c665f;
 }
 
 .telemetry-num {
   margin-top: 4px;
   font-family: var(--vp-font-family-mono);
-  font-size: 1.45rem;
+  font-size: 1.42rem;
   font-weight: 600;
-  color: #fafafa;
+  color: #e8e3da;
 }
 
 .telemetry-desc {
   margin-top: 2px;
   font-size: 0.76rem;
-  color: #a1a1aa;
+  color: #9e988f;
 }
 
 @media (max-width: 640px) {
@@ -370,11 +427,11 @@ function handleCardMove(e: MouseEvent) {
 .section-block {
   max-width: 1140px;
   margin: 0 auto;
-  padding: 72px 24px 12px;
+  padding: 68px 24px 12px;
 }
 
 .section-head {
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 .mono-kicker {
@@ -382,26 +439,26 @@ function handleCardMove(e: MouseEvent) {
   font-family: var(--vp-font-family-mono);
   font-size: 0.72rem;
   letter-spacing: 0.14em;
-  color: #f43f5e;
+  color: #9ab826;
   margin-bottom: 6px;
 }
 
 .section-title {
   margin: 0;
-  font-size: 1.45rem;
+  font-size: 1.42rem;
   font-weight: 600;
   letter-spacing: -0.02em;
-  color: #fafafa;
+  color: #e8e3da;
 }
 
-/* Swiss Hairline Bento Grid */
+/* Sharp Organic Bento Grid */
 .bento-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 12px;
+  background: rgba(232, 227, 218, 0.09);
+  border: 1px solid rgba(232, 227, 218, 0.09);
+  border-radius: 6px;
   overflow: hidden;
 }
 
@@ -418,7 +475,7 @@ function handleCardMove(e: MouseEvent) {
   display: flex;
   flex-direction: column;
   padding: 24px 22px;
-  background: #0e0e11;
+  background: #100e11;
   text-decoration: none !important;
   overflow: hidden;
   transition: background-color 0.2s ease;
@@ -430,12 +487,12 @@ function handleCardMove(e: MouseEvent) {
   inset: 0;
   opacity: 0;
   pointer-events: none;
-  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(244, 63, 94, 0.1), transparent 65%);
+  background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(184, 50, 62, 0.14), transparent 65%);
   transition: opacity 0.22s ease;
 }
 
 .bento-card:hover {
-  background: #121216;
+  background: #151216;
 }
 
 .bento-card:hover::before {
@@ -453,19 +510,19 @@ function handleCardMove(e: MouseEvent) {
 }
 
 .bento-num {
-  color: #f43f5e;
+  color: #d4424e;
   font-weight: 600;
 }
 
 .bento-code {
-  color: #52525b;
+  color: #6c665f;
 }
 
 .bento-title {
   margin: 0 0 10px;
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   font-weight: 600;
-  color: #fafafa;
+  color: #e8e3da;
 }
 
 .bento-desc {
@@ -473,28 +530,28 @@ function handleCardMove(e: MouseEvent) {
   flex: 1;
   font-size: 0.86rem;
   line-height: 1.68;
-  color: #a1a1aa;
+  color: #9e988f;
 }
 
 .bento-foot {
   margin-top: 22px;
   padding-top: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(232, 227, 218, 0.06);
   display: flex;
   align-items: center;
   justify-content: space-between;
   font-size: 0.82rem;
-  color: #d4d4d8;
+  color: #cfc9bf;
 }
 
 .bento-arrow {
-  color: #71717a;
+  color: #6c665f;
   transition: transform 0.18s ease, color 0.18s ease;
 }
 
 .bento-card:hover .bento-arrow {
   transform: translateX(4px);
-  color: #f43f5e;
+  color: #9ab826;
 }
 
 .section-codex {
@@ -510,7 +567,7 @@ function handleCardMove(e: MouseEvent) {
 /* Minimal Footer */
 .min-footer {
   margin-top: 40px;
-  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  border-top: 1px solid rgba(232, 227, 218, 0.08);
 }
 
 .footer-inner {
@@ -527,7 +584,7 @@ function handleCardMove(e: MouseEvent) {
 .footer-copy {
   font-family: var(--vp-font-family-mono);
   font-size: 0.76rem;
-  color: #71717a;
+  color: #6c665f;
 }
 
 .footer-links {
@@ -538,12 +595,12 @@ function handleCardMove(e: MouseEvent) {
 }
 
 .footer-links a {
-  color: #a1a1aa;
+  color: #9e988f;
   text-decoration: none;
   transition: color 0.16s ease;
 }
 
 .footer-links a:hover {
-  color: #fafafa;
+  color: #e8e3da;
 }
 </style>

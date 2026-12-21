@@ -3,13 +3,14 @@ import { ref, onMounted, onUnmounted } from 'vue'
 
 const canvasRef = ref<HTMLCanvasElement | null>(null)
 
-interface Node {
+interface SporeNode {
   x: number
   y: number
   vx: number
   vy: number
-  r: number
+  size: number
   pulse: number
+  kind: 'bone' | 'crimson' | 'moss'
 }
 
 let rafId = 0
@@ -25,19 +26,24 @@ onMounted(() => {
   let width = 0
   let height = 0
   let dpr = Math.min(window.devicePixelRatio || 1, 2)
-  let nodes: Node[] = []
+  let nodes: SporeNode[] = []
   const mouse = { x: -9999, y: -9999, active: false }
 
   function initNodes() {
-    const count = Math.max(32, Math.min(68, Math.floor((width * height) / 18000)))
-    nodes = Array.from({ length: count }, () => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.28,
-      vy: (Math.random() - 0.5) * 0.28,
-      r: Math.random() * 1.4 + 0.7,
-      pulse: Math.random() * Math.PI * 2
-    }))
+    const count = Math.max(36, Math.min(72, Math.floor((width * height) / 16500)))
+    nodes = Array.from({ length: count }, (_, idx) => {
+      const mod = idx % 10
+      const kind: SporeNode['kind'] = mod < 3 ? 'moss' : mod < 6 ? 'crimson' : 'bone'
+      return {
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * 0.24,
+        vy: kind === 'moss' ? -(Math.random() * 0.22 + 0.06) : (Math.random() - 0.5) * 0.24,
+        size: kind === 'moss' ? (Math.random() > 0.5 ? 3 : 2) : 2,
+        pulse: Math.random() * Math.PI * 2,
+        kind
+      }
+    })
   }
 
   function resize() {
@@ -74,47 +80,45 @@ onMounted(() => {
     if (!ctx) return
     ctx.clearRect(0, 0, width, height)
 
-    // Subtle tactical dot-grid backdrop
-    const grid = 36
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.045)'
+    // Crisp pixel dot-grid backdrop
+    const grid = 32
+    ctx.fillStyle = 'rgba(232, 227, 218, 0.042)'
     for (let gx = grid / 2; gx < width; gx += grid) {
       for (let gy = grid / 2; gy < height; gy += grid) {
-        ctx.fillRect(gx, gy, 1, 1)
+        ctx.fillRect(Math.floor(gx), Math.floor(gy), 1, 1)
       }
     }
 
-    const linkDist = 135
-    const mouseDist = 175
+    const linkDist = 128
+    const mouseDist = 170
 
     for (let i = 0; i < nodes.length; i++) {
       const n = nodes[i]
       if (!reducedMotion) {
         n.x += n.vx
         n.y += n.vy
-        n.pulse += 0.018
+        n.pulse += 0.02
 
-        // Gentle mouse interaction
         if (mouse.active) {
           const dx = mouse.x - n.x
           const dy = mouse.y - n.y
           const d = Math.hypot(dx, dy)
-          if (d < mouseDist && d > 12) {
-            const force = ((mouseDist - d) / mouseDist) * 0.012
+          if (d < mouseDist && d > 14) {
+            const force = ((mouseDist - d) / mouseDist) * 0.011
             n.vx += (dx / d) * force
             n.vy += (dy / d) * force
           }
         }
 
-        // Dampen velocity to keep motion calm and restrained
         n.vx *= 0.992
         n.vy *= 0.992
         const speed = Math.hypot(n.vx, n.vy)
-        if (speed < 0.08) {
-          n.vx += (Math.random() - 0.5) * 0.02
-          n.vy += (Math.random() - 0.5) * 0.02
-        } else if (speed > 0.65) {
-          n.vx = (n.vx / speed) * 0.65
-          n.vy = (n.vy / speed) * 0.65
+        if (speed < 0.07) {
+          n.vx += (Math.random() - 0.5) * 0.018
+          n.vy += n.kind === 'moss' ? -0.02 : (Math.random() - 0.5) * 0.018
+        } else if (speed > 0.58) {
+          n.vx = (n.vx / speed) * 0.58
+          n.vy = (n.vy / speed) * 0.58
         }
 
         if (n.x < -10) n.x = width + 10
@@ -123,34 +127,42 @@ onMounted(() => {
         if (n.y > height + 10) n.y = -10
       }
 
-      // Connect nearby nodes
-      for (let j = i + 1; j < nodes.length; j++) {
-        const m = nodes[j]
-        const dist = Math.hypot(n.x - m.x, n.y - m.y)
-        if (dist < linkDist) {
-          const alpha = (1 - dist / linkDist) * 0.14
-          const nearMouse =
-            mouse.active &&
-            (Math.hypot(mouse.x - n.x, mouse.y - n.y) < mouseDist ||
-              Math.hypot(mouse.x - m.x, mouse.y - m.y) < mouseDist)
+      // Connect nearby bone & crimson mycelial nodes
+      if (n.kind !== 'moss') {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const m = nodes[j]
+          if (m.kind === 'moss') continue
+          const dist = Math.hypot(n.x - m.x, n.y - m.y)
+          if (dist < linkDist) {
+            const alpha = (1 - dist / linkDist) * 0.15
+            const nearMouse =
+              mouse.active &&
+              (Math.hypot(mouse.x - n.x, mouse.y - n.y) < mouseDist ||
+                Math.hypot(mouse.x - m.x, mouse.y - m.y) < mouseDist)
 
-          ctx.strokeStyle = nearMouse
-            ? `rgba(225, 29, 72, ${Math.min(0.36, alpha * 2.4)})`
-            : `rgba(255, 255, 255, ${alpha})`
-          ctx.lineWidth = nearMouse ? 0.9 : 0.65
-          ctx.beginPath()
-          ctx.moveTo(n.x, n.y)
-          ctx.lineTo(m.x, m.y)
-          ctx.stroke()
+            ctx.strokeStyle = nearMouse
+              ? `rgba(212, 66, 78, ${Math.min(0.42, alpha * 2.6)})`
+              : n.kind === 'crimson' || m.kind === 'crimson'
+                ? `rgba(184, 50, 62, ${alpha * 1.15})`
+                : `rgba(232, 227, 218, ${alpha * 0.85})`
+            ctx.lineWidth = nearMouse ? 1 : 0.7
+            ctx.beginPath()
+            ctx.moveTo(n.x, n.y)
+            ctx.lineTo(m.x, m.y)
+            ctx.stroke()
+          }
         }
       }
 
-      // Connect to mouse pointer cleanly
+      // Mouse tether
       if (mouse.active) {
         const md = Math.hypot(mouse.x - n.x, mouse.y - n.y)
         if (md < mouseDist) {
-          const mAlpha = (1 - md / mouseDist) * 0.34
-          ctx.strokeStyle = `rgba(244, 63, 94, ${mAlpha})`
+          const mAlpha = (1 - md / mouseDist) * 0.32
+          ctx.strokeStyle =
+            n.kind === 'moss'
+              ? `rgba(154, 184, 38, ${mAlpha})`
+              : `rgba(212, 66, 78, ${mAlpha})`
           ctx.lineWidth = 0.8
           ctx.beginPath()
           ctx.moveTo(n.x, n.y)
@@ -159,13 +171,18 @@ onMounted(() => {
         }
       }
 
-      // Draw crisp node dot
+      // Crisp pixel-square spore particle (echoes logo pixel spores)
       const near = mouse.active && Math.hypot(mouse.x - n.x, mouse.y - n.y) < mouseDist
-      const glow = 0.28 + Math.sin(n.pulse) * 0.14
-      ctx.fillStyle = near ? 'rgba(244, 63, 94, 0.85)' : `rgba(255, 255, 255, ${glow})`
-      ctx.beginPath()
-      ctx.arc(n.x, n.y, near ? n.r * 1.35 : n.r, 0, Math.PI * 2)
-      ctx.fill()
+      const glow = 0.34 + Math.sin(n.pulse) * 0.2
+      if (n.kind === 'moss') {
+        ctx.fillStyle = near ? 'rgba(180, 212, 53, 0.95)' : `rgba(154, 184, 38, ${glow + 0.15})`
+      } else if (n.kind === 'crimson') {
+        ctx.fillStyle = near ? 'rgba(212, 66, 78, 0.92)' : `rgba(184, 50, 62, ${glow + 0.12})`
+      } else {
+        ctx.fillStyle = near ? 'rgba(232, 227, 218, 0.88)' : `rgba(232, 227, 218, ${glow})`
+      }
+      const s = near ? n.size + 1 : n.size
+      ctx.fillRect(Math.round(n.x - s / 2), Math.round(n.y - s / 2), s, s)
     }
 
     if (!reducedMotion) {

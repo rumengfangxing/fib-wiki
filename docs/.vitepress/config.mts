@@ -1,13 +1,16 @@
 import { defineConfig } from 'vitepress'
 
+const base = process.env.VITEPRESS_BASE || '/'
+
 export default defineConfig({
   title: '菌染亵渎 · FIB Wiki',
   description: 'Fungal Infection : Blasphemy 官方整合包玩家百科与实时图鉴库',
   lang: 'zh-CN',
-  base: process.env.VITEPRESS_BASE || '/',
+  base,
   appearance: 'force-dark',
   head: [
-    ['meta', { name: 'theme-color', content: '#09090b' }],
+    ['meta', { name: 'theme-color', content: '#09080a' }],
+    ['link', { rel: 'icon', type: 'image/png', href: `${base}favicon.png` }],
     ['link', { rel: 'preconnect', href: 'https://fonts.loli.net' }],
     ['link', { rel: 'preconnect', href: 'https://gstatic.loli.net', crossorigin: '' }],
     [
@@ -19,7 +22,8 @@ export default defineConfig({
     ]
   ],
   themeConfig: {
-    siteTitle: 'FIB // 菌染亵渎',
+    logo: '/logo-compact.png',
+    siteTitle: false,
     search: {
       provider: 'local',
       options: {

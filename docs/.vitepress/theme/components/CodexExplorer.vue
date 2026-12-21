@@ -191,9 +191,9 @@ function handleCardMove(e: MouseEvent) {
   flex-direction: column;
   gap: 14px;
   padding: 18px;
-  background: #0e0e11;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 12px;
+  background: #100e11;
+  border: 1px solid rgba(232, 227, 218, 0.08);
+  border-radius: 6px;
 }
 
 .codex-search-wrap {
@@ -207,29 +207,29 @@ function handleCardMove(e: MouseEvent) {
   left: 14px;
   width: 16px;
   height: 16px;
-  color: #71717a;
+  color: #6c665f;
   pointer-events: none;
 }
 
 .codex-search-input {
   width: 100%;
   padding: 11px 52px 11px 40px;
-  border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 4px;
+  border: 1px solid rgba(232, 227, 218, 0.09);
   background: #09090b;
-  color: #fafafa;
+  color: #e8e3da;
   font-size: 0.92rem;
   outline: none;
   transition: border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .codex-search-input::placeholder {
-  color: #52525b;
+  color: #5c5650;
 }
 
 .codex-search-input:focus {
-  border-color: rgba(255, 255, 255, 0.28);
-  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.12);
+  border-color: rgba(232, 227, 218, 0.28);
+  box-shadow: 0 0 0 3px rgba(184, 50, 62, 0.12);
 }
 
 .codex-clear-btn {
@@ -237,17 +237,17 @@ function handleCardMove(e: MouseEvent) {
   right: 10px;
   padding: 2px 7px;
   border-radius: 5px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(232, 227, 218, 0.12);
   background: #141418;
-  color: #a1a1aa;
+  color: #9e988f;
   font-family: var(--vp-font-family-mono);
   font-size: 0.68rem;
   cursor: pointer;
 }
 
 .codex-clear-btn:hover {
-  color: #fafafa;
-  border-color: rgba(255, 255, 255, 0.28);
+  color: #e8e3da;
+  border-color: rgba(232, 227, 218, 0.28);
 }
 
 .codex-meta-row {
@@ -272,32 +272,32 @@ function handleCardMove(e: MouseEvent) {
   border-radius: 7px;
   border: 1px solid transparent;
   background: transparent;
-  color: #a1a1aa;
+  color: #9e988f;
   font-size: 0.82rem;
   cursor: pointer;
   transition: all 0.15s ease;
 }
 
 .codex-tab:hover {
-  color: #fafafa;
-  background: rgba(255, 255, 255, 0.04);
+  color: #e8e3da;
+  background: rgba(232, 227, 218, 0.04);
 }
 
 .codex-tab.active {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.14);
-  color: #fafafa;
+  background: rgba(232, 227, 218, 0.08);
+  border-color: rgba(232, 227, 218, 0.14);
+  color: #e8e3da;
   font-weight: 500;
 }
 
 .codex-tab-count {
   font-family: var(--vp-font-family-mono);
   font-size: 0.7rem;
-  color: #71717a;
+  color: #6c665f;
 }
 
 .codex-tab.active .codex-tab-count {
-  color: #f43f5e;
+  color: #d4424e;
 }
 
 .codex-quick-tags {
@@ -309,9 +309,9 @@ function handleCardMove(e: MouseEvent) {
 .quick-chip {
   padding: 3px 8px;
   border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(232, 227, 218, 0.07);
   background: transparent;
-  color: #71717a;
+  color: #6c665f;
   font-family: var(--vp-font-family-mono);
   font-size: 0.74rem;
   cursor: pointer;
@@ -319,8 +319,8 @@ function handleCardMove(e: MouseEvent) {
 }
 
 .quick-chip:hover {
-  color: #fafafa;
-  border-color: rgba(255, 255, 255, 0.2);
+  color: #e8e3da;
+  border-color: rgba(232, 227, 218, 0.2);
 }
 
 .codex-status-row {
@@ -333,15 +333,15 @@ function handleCardMove(e: MouseEvent) {
   font-family: var(--vp-font-family-mono);
   font-size: 0.72rem;
   letter-spacing: 0.06em;
-  color: #71717a;
+  color: #6c665f;
 }
 
 .codex-status-row strong {
-  color: #fafafa;
+  color: #e8e3da;
 }
 
 .mono-muted {
-  color: #52525b;
+  color: #5c5650;
 }
 
 .codex-grid {
@@ -364,9 +364,9 @@ function handleCardMove(e: MouseEvent) {
   flex-direction: column;
   gap: 9px;
   padding: 16px 17px 18px;
-  border-radius: 10px;
-  background: #0e0e11;
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 6px;
+  background: #100e11;
+  border: 1px solid rgba(232, 227, 218, 0.07);
   overflow: hidden;
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
@@ -377,12 +377,12 @@ function handleCardMove(e: MouseEvent) {
   inset: 0;
   opacity: 0;
   pointer-events: none;
-  background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.06), transparent 65%);
+  background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(232, 227, 218, 0.06), transparent 65%);
   transition: opacity 0.22s ease;
 }
 
 .codex-card:hover {
-  border-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(232, 227, 218, 0.2);
   transform: translateY(-2px);
 }
 
@@ -404,24 +404,24 @@ function handleCardMove(e: MouseEvent) {
   font-family: var(--vp-font-family-mono);
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  color: #a1a1aa;
+  color: #9e988f;
 }
 
 .tag-dot {
   width: 6px;
   height: 6px;
-  border-radius: 50%;
+  border-radius: 1px;
 }
 
-.dot-crimson { background: #f43f5e; }
-.dot-white { background: #e4e4e7; }
-.dot-amber { background: #f59e0b; }
-.dot-zinc { background: #71717a; }
+.dot-crimson { background: #d4424e; }
+.dot-white { background: #d8d2c7; }
+.dot-amber { background: #9ab826; }
+.dot-zinc { background: #6c665f; }
 
 .codex-id-pill {
   font-family: var(--vp-font-family-mono);
   font-size: 0.68rem;
-  color: #52525b;
+  color: #5c5650;
   max-width: 150px;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -434,7 +434,7 @@ function handleCardMove(e: MouseEvent) {
   border: none !important;
   font-size: 0.98rem !important;
   font-weight: 600;
-  color: #fafafa !important;
+  color: #e8e3da !important;
   line-height: 1.4;
 }
 
@@ -442,7 +442,7 @@ function handleCardMove(e: MouseEvent) {
   margin: 0 !important;
   font-size: 0.84rem;
   line-height: 1.65;
-  color: #a1a1aa !important;
+  color: #9e988f !important;
   display: -webkit-box;
   -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
@@ -452,20 +452,20 @@ function handleCardMove(e: MouseEvent) {
 .codex-empty {
   text-align: center;
   padding: 44px 20px;
-  border-radius: 10px;
-  border: 1px dashed rgba(255, 255, 255, 0.1);
-  background: #0e0e11;
+  border-radius: 6px;
+  border: 1px dashed rgba(232, 227, 218, 0.1);
+  background: #100e11;
 }
 
 .empty-title {
   font-size: 0.98rem;
-  color: #e4e4e7;
+  color: #d8d2c7;
   margin-bottom: 4px;
 }
 
 .empty-sub {
   font-size: 0.84rem;
-  color: #71717a;
+  color: #6c665f;
 }
 
 .codex-more-wrap {
@@ -476,17 +476,17 @@ function handleCardMove(e: MouseEvent) {
 
 .codex-more-btn {
   padding: 9px 22px;
-  border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: #121216;
-  color: #e4e4e7;
+  border-radius: 4px;
+  border: 1px solid rgba(232, 227, 218, 0.14);
+  background: #161317;
+  color: #d8d2c7;
   font-size: 0.86rem;
   cursor: pointer;
   transition: all 0.18s ease;
 }
 
 .codex-more-btn:hover {
-  border-color: rgba(255, 255, 255, 0.3);
-  background: #18181d;
+  border-color: rgba(232, 227, 218, 0.3);
+  background: #1c181e;
 }
 </style>
